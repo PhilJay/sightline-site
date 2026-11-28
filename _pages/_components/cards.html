@@ -1,0 +1,7 @@
+<!--
+Two equal cards side by side, stacking on phones. Write each card as <article><h3>Name</h3><p><strong>Price</strong> label</p><p>Detail</p><p><small>Optional note</small></p></article>. The first card is highlighted as the product the page is about. A trailing <p> becomes a full-width highlight under the cards.
+Attributes: label (what the cards show, for screen readers).
+-->
+<div class="page-cards" role="group" aria-label="{{label}}">
+  {{content}}
+</div>

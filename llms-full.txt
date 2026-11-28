@@ -408,9 +408,23 @@ macOS | 14 or later, recording 15. | 13.0 or later.
 
 #### CleanShot X lifetime alternative: what it costs.
 
-Sightline Pro is $29.99 once and includes all future updates, including major versions, with no renewal. CleanShot X Basic is $35 with 1 year of updates from the purchase date; after that it’s $19 a year per seat to keep getting new versions, or you keep the last version without renewing. Cloud Pro subscribers always get the latest version.
+##### Sightline
 
-To stay updated for 3 years at list price that’s $35 + $19 + $19 = $73 for CleanShot, against $29.99 once for Sightline, or $22.99 with the code [SIGHTLINELIFEDISCOUNT26](https://apps.apple.com/redeem?ctx=offercodes&id=6812521593&code=SIGHTLINELIFEDISCOUNT26) until 31 December 2026 (US price). In November 2026 CleanShot also showed a 30% sale at $24.50, below Sightline’s regular lifetime price. CleanShot Pro is $10 per user a month billed yearly, for unlimited Cloud and teams.
+$29.99
+
+Lifetime, all future updates, no renewal.
+
+$22.99 with [SIGHTLINELIFEDISCOUNT26](https://apps.apple.com/redeem?ctx=offercodes&id=6812521593&code=SIGHTLINELIFEDISCOUNT26) until 31 December 2026
+
+##### CleanShot X
+
+$35
+
+1 year of updates, then $19/year
+
+3 years of updates: $29.99 vs $73
+
+CleanShot can keep the last version without renewing. Cloud Pro always gets the latest version. November 2026 sale price: $24.50.
 
 #### Is Sightline right for you?
 
