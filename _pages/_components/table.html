@@ -1,0 +1,9 @@
+<!--
+A comparison table in the site's card style. Write a head row of <th>, then each row as <tr><th scope="row">Topic</th><td data-label="Column name">…</td></tr>. The data-label shows above the answer on phones, where each row becomes a card. The second column, the first of the answers, is highlighted as the product the page is about.
+Attributes: label (what the table shows, for screen readers).
+-->
+<div class="page-table" role="region" aria-label="{{label}}" tabindex="0">
+  <table>
+    {{content}}
+  </table>
+</div>
