@@ -205,6 +205,7 @@ class TextMaker(HTMLParser):
         self.parts = []
         self.links = []
         self.skip = 0
+        self.first_cell = True
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -216,6 +217,12 @@ class TextMaker(HTMLParser):
             self.parts.append('\n\n' + self.HEADINGS[tag])
         elif tag in self.BLOCKS:
             self.parts.append('\n\n')
+            self.first_cell = True
+        elif tag in ('td', 'th'):
+            self.parts.append('' if self.first_cell else ' | ')
+            self.first_cell = False
+        elif tag == 'small':
+            self.parts.append(' ')
         elif tag == 'li':
             self.parts.append('\n- ')
         elif tag == 'br':

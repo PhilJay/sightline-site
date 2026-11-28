@@ -167,6 +167,14 @@
         },
         {
           "@type": "Question",
+          "name": "Ist Sightline eine CleanShot X Alternative?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, wenn du einen Videoeditor willst, den du nachträglich änderst, dazu Unterschiede zeigen und KI-Agenten-Werkzeuge, ohne Konto. Sightline hat keinen Link-Dienst; Teams, die gehostete Teilen-Links brauchen, finden das hier nicht. Preise und Quellen vom November 2026 stehen im Vergleich von Sightline und CleanShot X."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Verlassen meine Screenshots meinen Mac?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -1248,6 +1256,32 @@ kbd { background: rgba(16, 38, 43, 0.05); }
 }
 .page-checks b { color: var(--text); font-weight: 650; }
 
+.page-table { max-width: 980px; margin: 0 auto; overflow-x: auto; border-radius: var(--radius); background: var(--card-bg); border: 1px solid var(--card-border); }
+.page-table table { width: 100%; border-collapse: collapse; }
+.page-table th, .page-table td { padding: 16px 22px; text-align: left; vertical-align: top; font-size: 15px; line-height: 1.5; color: var(--text-soft); border-top: 1px solid var(--line); }
+.page-table thead th { padding-block: 20px 14px; border-top: 0; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-dim); }
+.page-table tbody th { width: 22%; font-weight: 650; color: var(--text); }
+.page-table td:nth-child(2), .page-table thead th:nth-child(2) { background: var(--accent-soft); }
+.page-table thead th:nth-child(2) { color: var(--text); }
+.page-table b { color: var(--text); font-weight: 650; }
+.page-table td small { display: block; margin-top: 4px; font-size: 13px; line-height: 1.45; color: var(--text-dim); }
+.page-table:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.page-cards { margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
+.page-cards article { display: flex; flex-direction: column; padding: 28px; border-radius: var(--radius); background: var(--card-bg); border: 1px solid var(--card-border); text-align: center; }
+.page-cards article:first-of-type { background: var(--accent-soft); }
+.page-cards h3 { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-dim); }
+.page-cards article:first-of-type h3 { color: var(--text); }
+.page-cards article p { margin: 8px 0 0; font-size: 16px; line-height: 1.45; color: var(--text-soft); }
+.page-cards article p:first-of-type { margin-top: 16px; }
+.page-cards article strong { display: block; font-size: 36px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; color: var(--text); }
+.page-cards article small { display: block; margin-top: 0; font-size: 13px; line-height: 1.45; color: var(--text-dim); }
+.page-cards article small span { white-space: nowrap; }
+.page-cards article p:has(small) { margin-top: auto; padding-top: 18px; }
+.page-cards > p { grid-column: 1 / -1; margin: 0; padding: 20px 24px; text-align: center; border-radius: var(--radius); background: var(--accent-soft); border: 1px solid rgba(31, 159, 161, 0.28); font-size: 22px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.35; color: var(--text); }
+.page-cards > p b { font-weight: 700; }
+.page-section > .page-cards + p { max-width: none; }
+
 @media (max-width: 900px) {
   .deal-card { grid-template-columns: 1fr; gap: 32px; padding: 40px; }
 }
@@ -1260,6 +1294,20 @@ kbd { background: rgba(16, 38, 43, 0.05); }
   .page-steps, .page-checks { grid-template-columns: 1fr; }
   .page-checks { padding: 4px 20px; }
   .page-checks li:nth-child(2) { border-top: 1px solid var(--line); }
+  .page-table { overflow: visible; }
+  .page-table thead { display: none; }
+  .page-table table, .page-table tbody, .page-table tr, .page-table th, .page-table td { display: block; width: auto; }
+  .page-table tbody tr { padding: 6px 20px 14px; border-top: 1px solid var(--line); }
+  .page-table tbody tr:first-child { border-top: 0; }
+  .page-table th, .page-table td { padding: 0; border-top: 0; background: none; }
+  .page-table tbody th { width: auto; padding-top: 12px; font-size: 16px; }
+  .page-table td { padding-top: 8px; }
+  .page-table td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--text-dim); }
+  .page-table td:nth-child(2) { background: none; }
+  .page-table td:nth-child(2)::before { color: var(--accent); }
+  .page-cards { grid-template-columns: 1fr; }
+  .page-cards article { padding: 24px 22px; }
+  .page-cards > p { font-size: 20px; padding: 18px 20px; }
 }
   </style>
   <!-- end styles.css -->
@@ -1633,6 +1681,10 @@ kbd { background: rgba(16, 38, 43, 0.05); }
           <details class="faq-item">
             <summary>Ersetzt Sightline das Bildschirmfoto-Werkzeug von macOS?</summary>
             <p>Es funktioniert genauso, mit ⌘⇧3, ⌘⇧4 und ⌘⇧5 und dem Vorschaubild in der Ecke, und bringt dazu einen Editor, Scroll-Aufnahme, Texterkennung, Hintergrund entfernen, angeheftete Aufnahmen, einen Verlauf und Bildschirmaufnahmen mit deiner Stimme, einem Videoeditor und mitlaufender Unschärfe.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Ist Sightline eine CleanShot X Alternative?</summary>
+            <p>Ja, wenn du einen Videoeditor willst, den du nachträglich änderst, dazu Unterschiede zeigen und KI-Agenten-Werkzeuge, ohne Konto. Sightline hat keinen Link-Dienst; Teams, die gehostete Teilen-Links brauchen, finden das hier nicht. Hier ist der <a href="/de/cleanshot-x-alternative/">Vergleich von Sightline und CleanShot X</a>, mit Preisen und Quellen vom November 2026.</p>
           </details>
           <details class="faq-item">
             <summary>Wie mache ich einen scrollenden Screenshot auf dem Mac?</summary>
