@@ -180,7 +180,7 @@ Yes. Before you record, set Pointer to Editable in the editor in Settings > Reco
 
 ### How do I take a scrolling screenshot on a Mac?
 
-Choose Scrolling Capture in Sightline's menu, pick the area or window, and scroll yourself or let Sightline scroll for you. It stitches the frames into one tall image, for long web pages, chats or Terminal output.
+Choose Scrolling Capture in Sightline's menu, pick the area or window, and scroll at your own pace. It stitches the frames into one tall image, for long web pages, chats or Terminal output.
 
 ### Why does ⌘⇧6 ask Siri instead of starting scrolling capture?
 
