@@ -349,7 +349,7 @@ Any MCP client, such as Claude Code, Claude Desktop, Codex and Cursor.
 
 ##### Does it cost anything?
 
-Sightline is a free download. Agent access is part of Sightline Pro: 7 days free, then $3.99 a month, $24.99 a year or $29.99 once (US prices).
+Sightline is a free download. Agent access is part of Sightline Pro: 7 days free, then $29.99 once, or $24.99 a year or $3.99 a month (US prices).
 
 ##### Where do the screenshots go?
 
@@ -671,7 +671,7 @@ On Macs with Apple Intelligence, yes. With Check captures for sensitive content 
 
 ##### Does it cost anything?
 
-Sightline is a free download. Agent access is part of Sightline Pro: 7 days free, then $3.99 a month, $24.99 a year or $29.99 once (US prices).
+Sightline is a free download. Agent access is part of Sightline Pro: 7 days free, then $29.99 once, or $24.99 a year or $3.99 a month (US prices).
 
 Using Claude Code? See [how Claude Code checks your app against the design](https://sightlinemac.com/claude-code-screenshots/).
 
