@@ -27,7 +27,7 @@ That became the idea: one app that is a really good screenshot and recording too
 - Screen recording and video editor: record with a camera overlay you can still move later, then edit on a timeline with clips, speed from 0.5x to 15x, sound, crop, zoom on clicks, keystrokes, a smooth pointer, and blurs that stay on what they cover while the page scrolls. Export to MP4, MOV or GIF
 - History: everything you copied or saved, searchable by the text inside the screenshots. Captures are named after what is in them
 - Privacy: passwords and API keys are found and blurred before you share. AI features run on-device with Apple Intelligence. No account, no analytics, no Sightline server; text recognition, naming and the secret check run on the Mac
-- For AI agents: a local MCP server and CLI with 24 tools, also available as a Claude Code plugin (https://github.com/PhilJay/sightline-mcp). Agent access is off by default, every new agent asks once, and agents only read and write inside the screenshot folder
+- For AI agents: a local MCP server and CLI with 29 tools (28 in the App Store build), also available as a Claude Code plugin (https://github.com/PhilJay/sightline-mcp). Agent access is off by default, every new agent asks once, and agents only read and write inside the screenshot folder
 
 ## Files
 
