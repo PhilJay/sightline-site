@@ -323,6 +323,8 @@ claude mcp add --scope user sightline -- \ "/Applications/Sightline.app/Contents
 
 Prefer the terminal? The command above does the same. Every tool is in the [MCP reference](https://sightlinemac.com/docs/mcp/), and Codex or Cursor users can [set up the same screenshot MCP server in their client](https://sightlinemac.com/mcp-screenshot-server/).
 
+Want ready-made steps? The [Sightline plugin for Claude Code](https://sightlinemac.com/docs/mcp/#claude-code-plugin) adds skills such as /sightline:compare-ui-with-design.
+
 #### You stay in control.
 
 - Off until you turn it on in Settings › AI Agents
