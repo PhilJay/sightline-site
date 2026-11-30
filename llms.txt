@@ -48,6 +48,7 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 
 - Sightline has a built in MCP server. AI agents use it to capture the screen, read text, find earlier captures, annotate, record and edit screencasts, and check their own UI work against a design.
 - Agents can work live in the editor the user has open: they list the open editors, and their marks, cuts, zooms and looks appear in that window, animated and with the agent's name, as one undo step per request.
+- For a recording open in the editor, an agent can propose a plan of edits, such as zooms on the important moments and blurs on emails and keys. The user sees it in a plan panel with a tick per step, steps listed by start time, and applies it there or agrees in the chat. Each step is its own undo step. Agents can also join 2 to 10 recordings into one, search a recording for text and for windows, and preview the result.
 - Connect: in Sightline, open Settings > AI Agents, turn on agent access and click Connect for Claude Code, Claude Desktop or Codex. Any other MCP client works by running `/Applications/Sightline.app/Contents/MacOS/sightline-cli mcp` as a stdio server. Each agent asks for permission the first time.
 - Command line (CLI): `sightline-cli tools` lists the tools; `sightline-cli <tool> --json '{...}'` calls one and prints JSON.
 
@@ -63,7 +64,9 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 - `export_pictures`: write every picture of an editor window, like Export All.
 - `remove_background`: lift the subject of a screenshot off its background into a new transparent PNG, on the Mac (macOS 27).
 - `open_in_editor`, `copy_to_clipboard`: hand the result to the user, in an editor in edit or view mode or on the clipboard; copy a picture the user has open as it looks, or all pictures of its window.
-- `record_screen`, `last_recording`, `inspect_recording`, `save_replay`: record the screen at its original size, 1080p or 720p, never with the microphone or the camera, find and inspect recordings with their clicks, keys and camera, save the last seconds.
+- `record_screen`, `last_recording`, `inspect_recording`, `save_replay`: record the screen at its original size, 1080p or 720p, never with the microphone or the camera, find and inspect recordings with their clicks, keys, camera and windows, get an overview of scenes with contact sheets, find emails, passwords and keys anywhere in a recording, preview a frame of the edited result, save the last seconds.
+- `join_recordings`: make one new recording out of 2 to 10 recordings, with their pointer, window and key tracks merged.
+- `propose_edits`, `apply_plan`, `plan_status`: propose a plan of edits to a recording open in the editor, apply it after the user agrees, and follow it. Blurs in a plan can name text (emails, passwords, keys) instead of a rectangle, and zooms can fit a rectangle or a window.
 - `last_screenshot`: the agent's newest screenshot.
 - `search_captures`: search the user's screenshots and recordings by file name and by the text inside screenshots, like History, with a snippet of the match and favorites.
 - `compare_with_design`: compare the screen with a design image and list what differs.
