@@ -123,13 +123,13 @@
   </url>
   <url>
     <loc>https://sightlinemac.com/resources/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
   <url>
     <loc>https://sightlinemac.com/de/resources/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
@@ -156,6 +156,18 @@
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/scrolling-screenshot-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/scrolling-screenshot-mac/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/shottr-alternative/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/shottr-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/shottr-alternative/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/de/shottr-alternative/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/shottr-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/shottr-alternative/"/>
   </url>
   <!-- end pages -->
 </urlset>
