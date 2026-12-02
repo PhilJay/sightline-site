@@ -680,11 +680,11 @@ Claude and Claude Code are trademarks of Anthropic, Codex of OpenAI and Cursor o
 
 ### Resources
 
-https://sightlinemac.com/resources/, updated 2026-11-29
+https://sightlinemac.com/resources/, updated 2026-12-02
 
 Guides, use cases and offers for Sightline, the screenshot and screen recording app for Mac.
 
-[   Screenshots Take a scrolling screenshot on your Mac How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once. Read →  ](https://sightlinemac.com/scrolling-screenshot-mac/) [   Comparison CleanShot X alternative for Mac: Sightline vs CleanShot X A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026. Read →  ](https://sightlinemac.com/cleanshot-x-alternative/) [   Screen recording Screen recording with webcam on your Mac Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor. Read →  ](https://sightlinemac.com/screen-recording-with-webcam-mac/) [   AI agents Give Codex screenshots on your Mac Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again. Read →  ](https://sightlinemac.com/codex-screenshots/) [   AI agents A screenshot MCP server for Claude Code, Codex and Cursor Sightline is a Mac screenshot app with a screenshot MCP server built in. Claude Code, Claude Desktop, Codex, Cursor or any MCP client can capture, read, mark up and record your screen, all on your Mac. Read →  ](https://sightlinemac.com/mcp-screenshot-server/) [   AI agents Let Claude Code see your Mac screen Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it. Read →  ](https://sightlinemac.com/claude-code-screenshots/) [   Design QA Compare your app with the design on your Mac Pin the design over your running app and Sightline numbers every spot that differs, says whether it moved, is missing or looks different, and keeps checking while you fix it. Read →  ](https://sightlinemac.com/compare-design-with-app/) [   Offers Black Friday: 3 months of Sightline Pro free Two App Store offer codes: SIGHTLINEEARLY gives 3 months of the yearly plan free, then $24.99/year. SIGHTLINELIFEDISCOUNT26 gets lifetime for $22.99 instead of $29.99. Read →  ](https://sightlinemac.com/black-friday/)
+[   Comparison Shottr alternative for Mac with screen recording: Sightline vs Shottr A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents, measuring and price, with sources, checked on 2 December 2026. Read →  ](https://sightlinemac.com/shottr-alternative/) [   Screenshots Take a scrolling screenshot on your Mac How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once. Read →  ](https://sightlinemac.com/scrolling-screenshot-mac/) [   Comparison CleanShot X alternative for Mac: Sightline vs CleanShot X A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026. Read →  ](https://sightlinemac.com/cleanshot-x-alternative/) [   Screen recording Screen recording with webcam on your Mac Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor. Read →  ](https://sightlinemac.com/screen-recording-with-webcam-mac/) [   AI agents Give Codex screenshots on your Mac Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again. Read →  ](https://sightlinemac.com/codex-screenshots/) [   AI agents A screenshot MCP server for Claude Code, Codex and Cursor Sightline is a Mac screenshot app with a screenshot MCP server built in. Claude Code, Claude Desktop, Codex, Cursor or any MCP client can capture, read, mark up and record your screen, all on your Mac. Read →  ](https://sightlinemac.com/mcp-screenshot-server/) [   AI agents Let Claude Code see your Mac screen Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it. Read →  ](https://sightlinemac.com/claude-code-screenshots/) [   Design QA Compare your app with the design on your Mac Pin the design over your running app and Sightline numbers every spot that differs, says whether it moved, is missing or looks different, and keeps checking while you fix it. Read →  ](https://sightlinemac.com/compare-design-with-app/) [   Offers Black Friday: 3 months of Sightline Pro free Two App Store offer codes: SIGHTLINEEARLY gives 3 months of the yearly plan free, then $24.99/year. SIGHTLINELIFEDISCOUNT26 gets lifetime for $22.99 instead of $29.99. Read →  ](https://sightlinemac.com/black-friday/)
 
 
 ### Screen recording with webcam on your Mac
@@ -821,5 +821,100 @@ In the Mac App Store version an agent can’t scroll other apps for you. It can 
 Sightline is a free download. Scrolling capture is part of Sightline Pro: 7 days free, then $29.99 once, $3.99 a month or $24.99 a year (US prices).
 
 macOS and Siri are trademarks of Apple Inc. Sightline is not affiliated with or endorsed by Apple.
+
+
+### Shottr alternative for Mac with screen recording: Sightline vs Shottr
+
+https://sightlinemac.com/shottr-alternative/, updated 2026-12-02
+
+A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents, measuring and price, with sources, checked on 2 December 2026.
+
+#### A Shottr alternative that also records your screen.
+
+Looking for a Shottr alternative on your Mac, usually because you need to record the screen too? Sightline is a screenshot and screen recording app with a full image and video editor. It also has Show Differences and a built-in MCP server for AI agents.
+
+Shottr is a tiny, fast screenshot tool that many people love for good reason. Here is how the two compare.
+
+#### Sightline vs Shottr at a glance.
+
+As of 2 December 2026: Shottr 1.10, prices in US dollars.
+
+Topic | Sightline | Shottr
+
+Price | $29.99 once, all future updates. Or $3.99 a month, $24.99 a year. | $12 once for Basic ($9 in its Black Friday sale), $30 for Friends Club. Not a subscription.
+
+Free use | Area and full screen capture, copy, save and pins. The editor is Pro. | Most features, with a reminder to buy after 30 days. Work use needs a license.
+
+Screen recording | Voice and camera, then a timeline editor with zooms, keystrokes and a blur that follows. MP4, MOV or GIF. | Not on its site.
+
+Scrolling capture | You scroll up or down, Sightline follows and stitches. | Scrolls for you, or you scroll in manual mode.
+
+Measuring and color | A magnifier mark and Pick Color. No screen ruler. | Screen ruler, pixel zoom and a color picker on Tab.
+
+Show Differences | Pin a design over your running app, every difference gets a number. | Overlay one image on a screenshot, or make a before/after GIF.
+
+AI agents | Built-in MCP server and CLI for Claude Code, Codex and others. | Not on its site. Raycast and Alfred extensions exist.
+
+macOS | 14 or later, recording 15. | 12 or later.
+
+#### Where Sightline does better.
+
+- Screen recording with your voice and camera
+- A real video editor: split, trim, zoom, crop and show keystrokes
+- Blur that follows what it covers while the page scrolls
+- Show Differences: a numbered list of what differs from the design
+- History by text: find a screenshot by a word in it
+- AI agents: Claude Code or Codex capture, mark up and compare for you
+
+#### Where Shottr is stronger.
+
+- Price: $12 once, and most features stay free
+- Pixel tools: the screen ruler and color shortcuts are hard to beat
+- Small and quick: a 2.5 MB download that opens a capture in about 165 ms
+- Older Macs: it runs on macOS 12, one license covers up to five Macs
+
+If you only ever take screenshots, Shottr is the simpler deal.
+
+#### What it costs.
+
+##### Sightline
+
+$29.99
+
+Lifetime, all future updates. Or $3.99 a month, $24.99 a year.
+
+$22.99 with [SIGHTLINELIFEDISCOUNT26](https://apps.apple.com/redeem?ctx=offercodes&id=6812521593&code=SIGHTLINELIFEDISCOUNT26) until 31 December 2026
+
+##### Shottr
+
+$12
+
+Basic, one-time. Friends Club $30.
+
+$9 in its Black Friday sale on 2 December 2026
+
+Sightline costs more because it is also a screen recorder, a video editor and an agent tool.
+
+#### Questions
+
+##### Is Sightline a good Shottr alternative?
+
+Yes, if you also record your screen, want to compare your app with a design, or want Claude Code or Codex to take screenshots for you. For screenshots alone, Shottr is cheaper.
+
+##### Can Shottr record the screen?
+
+Shottr’s site lists no screen recording as of 2 December 2026. Sightline records with your voice and camera and exports MP4, MOV or GIF.
+
+##### Can I use Shottr and Sightline together?
+
+Yes. Both run on the same Mac, so keep Shottr for the ruler and use Sightline for recordings and agents. Give them different shortcuts.
+
+##### Can I try Sightline before paying?
+
+Yes. It’s a free download, and Sightline Pro, with the editor, recording and AI agents, is free for 7 days.
+
+Sources, checked on 2 December 2026: Shottr’s [homepage](https://shottr.cc), [purchase page](https://shottr.cc/purchase.html), [release notes](https://shottr.cc/newversion.html) and [FAQ](https://shottr.cc/kb/faq); Sightline’s [App Store page](https://apps.apple.com/us/app/sightline-screenshots-ai/id6812521593) and [docs](https://sightlinemac.com/docs/). “Not on its site” means we didn’t find it there. Prices change, check before you buy.
+
+Shottr is a trademark of its owner. Sightline is not affiliated with or endorsed by Shottr.
 
 <!-- end pages -->
