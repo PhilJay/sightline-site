@@ -867,7 +867,6 @@ macOS | 14 or later, recording 15. | 12 or later.
 #### Where Shottr is stronger.
 
 - Pixel tools: the screen ruler and color shortcuts are hard to beat
-- Small and quick: a 2.5 MB download that opens a capture in about 165 ms
 - Older Macs: it runs on macOS 12, one license covers up to five Macs
 
 If you only need screenshots and pixel tools, Shottr is a fine pick.
