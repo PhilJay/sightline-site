@@ -952,6 +952,16 @@ kbd { background: rgba(16, 38, 43, 0.05); }
 .card.media.wide h3 { grid-row: 1; align-self: end; }
 .card.media.wide p { grid-row: 2; }
 .agent-feature { margin-top: 128px; }
+.plan-demo { max-width: 1080px; margin: 96px auto 0; }
+.plan-demo-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  margin: 0 auto 36px;
+  max-width: 760px;
+}
 @media (max-width: 1000px) {
   .grid.three .card.media, .grid .card.media.wide { grid-column: span 1; }
   .grid .card.media.wide { display: flex; padding-bottom: 28px; }
@@ -960,6 +970,8 @@ kbd { background: rgba(16, 38, 43, 0.05); }
   .card.media.wide h3 { align-self: auto; }
   .centerpiece { margin-bottom: 48px; }
   .agent-feature { margin-top: 96px; }
+  .plan-demo { margin-top: 72px; }
+  .plan-demo-copy { margin-bottom: 28px; }
 }
 @media (max-width: 600px) {
   .grid .card.media.wide { padding-bottom: 24px; }
@@ -1531,6 +1543,20 @@ kbd { background: rgba(16, 38, 43, 0.05); }
           <div><span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><path d="M9 12.5l2 2 4-4.5"/></svg></span><b>Sightline installieren</b>Aus dem Mac App Store, dann Bildschirmaufnahme erlauben.</div>
           <div><span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 0 0-5.7-5.7L11.5 6.8"/><path d="M14 10a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 0 0 5.7 5.7l1.1-1.1"/></svg></span><b>Mit einem Klick verbinden</b>Einstellungen › KI-Agenten › Verbinden für Claude Code, Claude Desktop oder Codex.</div>
           <div><span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5v6a2.5 2.5 0 0 1-2.5 2.5H11l-4 3.5V15h0.5A2.5 2.5 0 0 1 5 12.5z"/><path d="M9 9.5h6M9 12h3.5"/></svg></span><b>Einfach fragen</b>Jeder neue Agent fragt zuerst, und jede Markierung, die er zeichnet, bleibt für dich bearbeitbar.</div>
+        </div>
+        <div id="agent-plan" class="plan-demo reveal">
+          <div class="plan-demo-copy">
+            <p class="eyebrow">Neu in 2.1</p>
+            <h2>Dein Agent bearbeitet.<br>Du bestätigst jeden&nbsp;Schritt.</h2>
+            <p class="section-intro">Bitte ihn, eine Aufnahme zu bearbeiten, und er schlägt einen Plan vor, den du abhaken kannst: Zooms, Unschärfe und Schnitte. Wende die Schritte an, die du willst, und Widerrufen nimmt jeweils einen Schritt zurück.</p>
+          </div>
+          <div class="frame">
+            <video class="play-when-shown" muted loop playsinline preload="none" width="1280" height="720" poster="../assets/agent-plan-poster.webp?v=1" aria-label="Ein Plan von Claude Code im Sightline-Editor: E-Mails, Passwörter und Schlüssel unkenntlich machen, die Autofill-Liste unkenntlich machen und auf ein Fenster zoomen. Du bestätigst die vier Schritte, und Unschärfe und Zooms erscheinen auf der Zeitleiste">
+              <source src="../assets/agent-plan-av1.mp4?v=1" type="video/mp4; codecs=&quot;av01.0.05M.08&quot;">
+              <source src="../assets/agent-plan-hevc.mp4?v=1" type="video/mp4; codecs=&quot;hvc1.1.6.L93.B0&quot;">
+              <source src="../assets/agent-plan.mp4?v=1" type="video/mp4">
+            </video>
+          </div>
         </div>
         <article id="agent" class="feature flip reveal agent-feature">
           <div class="frame">
