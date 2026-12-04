@@ -62,6 +62,18 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/black-friday/"/>
   </url>
   <url>
+    <loc>https://sightlinemac.com/blur-screenshot-mac/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/blur-screenshot-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/blur-screenshot-mac/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/de/blur-screenshot-mac/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/blur-screenshot-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/blur-screenshot-mac/"/>
+  </url>
+  <url>
     <loc>https://sightlinemac.com/claude-code-screenshots/</loc>
     <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/claude-code-screenshots/"/>
@@ -123,13 +135,13 @@
   </url>
   <url>
     <loc>https://sightlinemac.com/resources/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
   <url>
     <loc>https://sightlinemac.com/de/resources/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
