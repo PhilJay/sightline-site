@@ -1,0 +1,54 @@
+---
+title: Blur part of a screenshot on your Mac
+description: How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share.
+lead: Press B, drag over what should stay private, and share. Sightline also spots passwords, keys and tokens for you.
+eyebrow: Blur and pixelate
+updated: 2026-12-04
+topic: Screenshots
+image: /assets/share/blur-screenshot-mac.webp
+image-alt: Blur part of a screenshot on your Mac: a terminal screenshot in Sightline’s editor with three secret values blurred and the note that 3 things here look sensitive, with Blur all, Choose and Ignore
+---
+<x-section title="How to blur part of a screenshot on a Mac.">
+  <p>To blur part of a screenshot on a Mac, open it in Sightline’s editor, press B and drag over what should stay private. Switch the blur to Pixelate in the bar above if you like the blocky look.</p>
+  <x-image src="/assets/seo/blur-screenshot-mac.svg" alt="Diagram: the same line with an email address and an API key hidden three ways. Blur, on the B key, is soft and good for faces, names and busy backgrounds. Pixelate turns it into blocks with a clear hidden look. A rectangle with Fill on, on the R key, leaves nothing of the text and is the one for passwords, keys and card numbers. Below, Sightline’s note that 3 things here look sensitive, with Blur all, Choose and Ignore" width="1600" height="820" />
+</x-section>
+
+<x-section title="Blur, pixelate or cover it.">
+  <x-steps>
+    <li><b>Open</b>Click the thumbnail after a capture, or open any PNG, JPEG or WebP with ⌘O.</li>
+    <li><b>Hide</b>Press B and drag over the part. For a solid box, press R and turn on Fill.</li>
+    <li><b>Share</b>Copy, save or share the image. Every mark stays editable later.</li>
+  </x-steps>
+  <p>The blurred pixels never go into the saved file. The original stays in Sightline’s own storage on your Mac, so you can move a blur later.</p>
+</x-section>
+
+<x-section title="Find passwords and API keys before you share.">
+  <x-checks>
+    <li><b>Passwords, keys and tokens</b> are found, with their names kept readable</li>
+    <li><b>Blur all</b> covers every value at once</li>
+    <li><b>Choose</b> lets you pick them one by one</li>
+    <li><b>On device</b> with Apple Intelligence, nothing is uploaded</li>
+  </x-checks>
+  <x-image src="/assets/feature-secrets-1040.webp" alt="A terminal screenshot in Sightline’s editor. The values of API_SECRET_KEY, ACCESS_TOKEN and DATABASE_PASSWORD are blurred while their names stay readable, and a note says 3 things here look sensitive, with Blur all, Choose and Ignore" width="1040" height="585" />
+  <p>Turn it on with Check captures for sensitive content in Settings › Capture. It needs macOS 26 and a Mac with Apple Intelligence.</p>
+</x-section>
+
+<x-section title="Which one keeps it private?">
+  <p>A light blur or small pixels over short text can sometimes be guessed back. For passwords, keys and card numbers, a filled rectangle is the safe choice.</p>
+  <p>No blur or detector catches everything, so look at the image before you send it. If a live key was ever visible, rotate it.</p>
+</x-section>
+
+<x-section title="Blur in recordings, too.">
+  <p>In Sightline’s video editor, a blur follows what it covers while the page scrolls or the window moves. See <a href="/docs/recordings/#blur-follows" hreflang="en">Blur that follows</a> in the docs.</p>
+</x-section>
+
+<x-section title="Questions">
+  <x-faq>
+    <x-question q="Can I blur a screenshot on a Mac without an app?">Not really. Preview’s Markup tools have shapes with a fill color but no blur, so the built-in way is a filled rectangle (Apple’s Preview User Guide, as of 4 December 2026).</x-question>
+    <x-question q="How do I pixelate instead of blur?">Pick the blur tool with B, then choose Pixelate in the bar above the image.</x-question>
+    <x-question q="Can it blur a face?">Yes. On macOS 27, set the blur tool to Subject and click the person or object to blur just that shape.</x-question>
+    <x-question q="Can my AI agent blur secrets for me?">Yes. Ask Claude Code or Codex to blur every API key in a screenshot and copy it, see <a href="/docs/mcp/#flow-secrets" hreflang="en">the MCP docs</a>. With Hide flagged credentials from agents on, agents get those values blurred too.</x-question>
+    <x-question q="What does it cost?">Sightline is a free download. The editor is part of Sightline Pro: 7 days free, then $29.99 once, $3.99 a month or $24.99 a year (US prices).</x-question>
+  </x-faq>
+  <p><small>macOS, Preview and Apple Intelligence are trademarks of Apple Inc. Sightline is not affiliated with or endorsed by Apple.</small></p>
+</x-section>

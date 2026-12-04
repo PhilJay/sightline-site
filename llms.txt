@@ -86,6 +86,7 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 ## Pages
 
 - [Black Friday: 3 months of Sightline Pro free](https://sightlinemac.com/black-friday/): Two App Store offer codes: SIGHTLINEEARLY gives 3 months of the yearly plan free, then $24.99/year. SIGHTLINELIFEDISCOUNT26 gets lifetime for $22.99 instead of $29.99.
+- [Blur part of a screenshot on your Mac](https://sightlinemac.com/blur-screenshot-mac/): How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share.
 - [Let Claude Code see your Mac screen](https://sightlinemac.com/claude-code-screenshots/): Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it.
 - [CleanShot X alternative for Mac: Sightline vs CleanShot X](https://sightlinemac.com/cleanshot-x-alternative/): A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026.
 - [Give Codex screenshots on your Mac](https://sightlinemac.com/codex-screenshots/): Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again.
