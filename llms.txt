@@ -97,7 +97,7 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 - [Screen recording with webcam on your Mac](https://sightlinemac.com/screen-recording-with-webcam-mac/): Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor.
 - [Take a scrolling screenshot on your Mac](https://sightlinemac.com/scrolling-screenshot-mac/): How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once.
 - [Shottr alternative for Mac with screen recording: Sightline vs Shottr](https://sightlinemac.com/shottr-alternative/): A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents and measuring, with sources, checked on 2 December 2026.
-- [Trim and cut a screen recording on your Mac](https://sightlinemac.com/trim-screen-recording-mac/): How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later. Plus the free QuickTime Player way.
+- [Trim and cut a screen recording on your Mac](https://sightlinemac.com/trim-screen-recording-mac/): How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later.
 
 <!-- end pages -->
 
