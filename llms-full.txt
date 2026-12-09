@@ -388,9 +388,9 @@ In Sightline’s video editor, a blur follows what it covers while the page scro
 
 #### Questions
 
-##### Can I blur a screenshot on a Mac without an app?
+##### Can I change a blur after saving?
 
-Not really. Preview’s Markup tools have shapes with a fill color but no blur, so the built-in way is a filled rectangle (Apple’s Preview User Guide, as of 4 December 2026).
+Yes. With Keep saved captures editable on, the default, opening the saved file again brings the marks back, and the original pixels stay in Sightline’s storage on your Mac.
 
 ##### How do I pixelate instead of blur?
 
@@ -408,7 +408,7 @@ Yes. Ask Claude Code or Codex to blur every API key in a screenshot and copy it,
 
 Sightline is a free download. The editor is part of Sightline Pro: 7 days free, then $29.99 once, $3.99 a month or $24.99 a year (US prices).
 
-macOS, Preview and Apple Intelligence are trademarks of Apple Inc. Sightline is not affiliated with or endorsed by Apple.
+macOS and Apple Intelligence are trademarks of Apple Inc. Sightline is not affiliated with or endorsed by Apple.
 
 
 ### Let Claude Code see your Mac screen
@@ -845,15 +845,6 @@ Save or Export draws the camera in, as MP4, MOV or GIF. Save Camera Video… wri
 
 Every option is in the [camera section of the recording docs](https://sightlinemac.com/docs/recordings/#camera).
 
-#### The built-in ways on macOS.
-
-macOS has no switch for a webcam overlay, but two built-in tools come close (Apple Support, as of 27 November 2026).
-
-- QuickTime Player: File › New Movie Recording shows your camera, View › Float on Top keeps it in front
-- Presenter Overlay: puts you over a screen you share in a video call, macOS 14 or later, Apple silicon
-
-Both are free. With QuickTime the camera is baked into the picture, so it can’t move later.
-
 #### Questions
 
 ##### How do I screen record with my webcam on a Mac?
@@ -870,13 +861,13 @@ That file is the plain screen video, with a camera badge on its thumbnail. Save 
 
 ##### What does it cost?
 
-Sightline is a free download. Recording is part of Sightline Pro and needs macOS 15: 7 days free, then $3.99 a month, $24.99 a year or $29.99 once (US prices).
+Sightline is a free download. Recording is part of Sightline Pro and needs macOS 15: 7 days free, then $29.99 once, $3.99 a month or $24.99 a year (US prices).
 
 ##### Does the camera leave my Mac?
 
 No. The camera is only on when you choose one, stays on your Mac, and AI agents connected to Sightline never turn it on.
 
-QuickTime, macOS and FaceTime are trademarks of Apple Inc. Sightline is not affiliated with or endorsed by Apple.
+macOS is a trademark of Apple Inc. Sightline is not affiliated with or endorsed by Apple.
 
 
 ### Take a scrolling screenshot on your Mac
@@ -907,12 +898,6 @@ Scrolling Capture is also in the menu bar, and in the ⇧⌘5 bar it’s the fou
 - A counter shows how many screens tall the image is so far
 
 The tall image goes wherever your screenshots go, so you can mark it up, [blur an address in the screenshot](https://sightlinemac.com/blur-screenshot-mac/) or crop it in the editor like any other capture.
-
-#### What macOS can do on its own.
-
-Apple’s screenshot guide covers the whole screen, a part of it, a window and the Screenshot app on ⇧⌘5. Each captures what is on screen right now, and none has a scrolling option (Apple Support, as of 29 November 2026).
-
-For a web page, your browser’s own save or export commands are a free option. For chats, mail and Terminal, you need an app that stitches.
 
 #### Questions
 
@@ -953,7 +938,7 @@ A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the 
 
 Looking for a Shottr alternative on your Mac, usually because you need to record the screen too? Sightline is a screenshot and screen recording app with a full image and video editor. It also has Show Differences and a built-in MCP server for AI agents.
 
-Shottr is a tiny, fast screenshot tool that many people love for good reason. Here is how the two compare.
+Shottr is a screenshot tool for Mac. Here is how the two compare.
 
 #### Sightline vs Shottr at a glance.
 
@@ -986,24 +971,22 @@ macOS | 14 or later, recording 15. | 12 or later.
 
 #### Where Shottr is stronger.
 
-- Pixel tools: the screen ruler and color shortcuts are hard to beat
+- Pixel tools: a screen ruler and color shortcuts
 - Older Macs: it runs on macOS 12, one license covers up to five Macs
-
-If you only need screenshots and pixel tools, Shottr is a fine pick.
 
 #### Questions
 
 ##### Is Sightline a good Shottr alternative?
 
-Yes, if you also record your screen, want to compare your app with a design, or want Claude Code or Codex to take screenshots for you. For screenshots alone, Shottr does the job well.
+Yes, if you also record your screen, want to compare your app with a design, or want Claude Code or Codex to take screenshots for you.
 
 ##### Can Shottr record the screen?
 
 Shottr’s site lists no screen recording as of 2 December 2026. Sightline records with your voice and camera and exports MP4, MOV or GIF.
 
-##### Can I use Shottr and Sightline together?
+##### Can I install Shottr and Sightline on the same Mac?
 
-Yes. Both run on the same Mac, so keep Shottr for the ruler and use Sightline for recordings and agents. Give them different shortcuts.
+Yes. Give them different shortcuts in each app’s settings if they overlap.
 
 ##### Can I try Sightline before paying?
 
