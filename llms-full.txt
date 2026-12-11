@@ -494,7 +494,7 @@ Looking for a CleanShot X alternative on your Mac? Sightline is a screenshot and
 
 #### Sightline vs CleanShot X at a glance.
 
-As of November 2026: Sightline 2.0.3, CleanShot X 5.0.4, prices in US dollars.
+As of November 2026: Sightline 2.1.0, CleanShot X 5.0.4, prices in US dollars.
 
 Topic | Sightline | CleanShot X
 
@@ -510,7 +510,7 @@ Secrets check | Finds passwords, API keys and tokens before you share and blurs 
 
 Search your captures | History searches the text inside your screenshots. The last 24 hours are free. | History up to one month, by type. Content search is described for Cloud.
 
-AI agents | Built-in MCP server and CLI (25 tools; 24 in the App Store build). | URL scheme API. No official MCP server on its site.
+AI agents | Built-in MCP server and CLI (29 tools; 28 in the App Store build). | URL scheme API. No official MCP server on its site.
 
 Cloud and account | No account, no analytics, no link service. Files stay on your Mac. | Optional Cloud: links, comments and teams.
 
@@ -734,13 +734,14 @@ Agents can’t see your screen on their own. Sightline is a Mac screenshot app w
 
 #### What the screenshot MCP server can do.
 
-The Mac App Store version has 24 tools. The same tools run from the terminal with sightline-cli.
+The Mac App Store version has 28 tools, without capture_scrolling. The same tools run from the terminal with sightline-cli.
 
 - Capture a display, an area or a window by app or title
 - Read the screen: text, QR codes, barcodes and colors
 - Compare with a design and get numbered differences
 - Mark up with boxes, arrows, numbers, text and blur
 - Record up to 60 seconds, then cut, zoom or export a GIF
+- Propose a plan of recording edits that you approve step by step
 - Find old captures by the text inside them
 
 #### Connect your client.
