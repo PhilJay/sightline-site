@@ -722,6 +722,68 @@ No. Pins stay in memory until you save, and Sightline has no account and no anal
 Figma is a trademark of Figma, Inc. Sightline is not affiliated with or endorsed by Figma.
 
 
+### Crop a screen recording on your Mac
+
+https://sightlinemac.com/crop-screen-recording-mac/, updated 2026-12-13
+
+How to crop a screen recording on a Mac. Cut away the menu bar, the Dock or a sidebar in Sightline’s video editor, pick a shape like 16:9, 1:1 or 9:16 for Shorts, and export the cropped video as MP4, MOV or GIF.
+
+#### How to crop a screen recording on a Mac.
+
+To crop a screen recording on a Mac, open it in Sightline’s video editor, press C for the Crop tool and drag a frame around the part to keep. Press Return, and the menu bar, the Dock and everything else outside the frame are gone from the whole video.
+
+#### Crop it in three steps.
+
+- OpenClick the thumbnail after you stop recording, or open the recording from History.
+- FramePress C and drag the part of the picture to keep. Pick a shape in the options bar if you need one.
+- ApplyPress Return, or Esc to cancel. Then save, copy or export.
+
+The crop covers the whole recording, not a stretch of it. Reset crop brings back the whole picture.
+
+#### Pick a shape: 16:9, 4:3, 1:1 or 9:16.
+
+- Free for any rectangle, such as one window
+- 16:9 for YouTube, slides and most players
+- 1:1 for a square post
+- 9:16 for Shorts, Reels and TikTok
+
+Cropping never moves your camera bubble, so it stays where you placed it.
+
+#### Export at the size you need.
+
+Export sizes count from the cropped picture: Original keeps its pixels, 1080p and 720p only scale down. A GIF’s width counts from the crop too.
+
+The crop size snaps to even pixels and is at least 32 × 32.
+
+#### Let your agent crop it.
+
+Ask Claude Code or Codex to crop the recording you have open to 9:16. With [annotate](https://sightlinemac.com/docs/mcp/#annotate), the agent sets the largest centered crop of that shape, and it shows up in your editor, ready to undo.
+
+#### Questions
+
+##### Can I crop an MP4 or MOV I already have?
+
+Yes. Open File (⌘O) opens MP4 and MOV recordings from anywhere, and ⌘E switches from view mode to the tools.
+
+##### Can I change the crop after saving?
+
+Yes. With Keep saved captures editable on, the default, opening the saved video brings back the crop with the clips, zooms and marks.
+
+##### Can I crop and zoom in the same video?
+
+Not at once. With zooms on the timeline the Crop tool says Remove the zooms to crop, and Zoom on Clicks is off while the video is cropped.
+
+##### Can I also cut out a mistake?
+
+Yes, in the same editor. See [how to trim and cut a screen recording](https://sightlinemac.com/trim-screen-recording-mac/).
+
+##### What does it cost?
+
+Sightline is a free download. Recording and the editor need Sightline Pro: 7 days free, then $29.99 once, $3.99 a month or $24.99 a year (US prices). Recording needs macOS 15.
+
+macOS is a trademark of Apple Inc., Claude Code of Anthropic and Codex of OpenAI. YouTube, Shorts, Reels and TikTok are trademarks of their owners. Sightline is not affiliated with or endorsed by them.
+
+
 ### A screenshot MCP server for Claude Code, Codex and Cursor
 
 https://sightlinemac.com/mcp-screenshot-server/, updated 2026-11-22
@@ -801,11 +863,11 @@ Claude and Claude Code are trademarks of Anthropic, Codex of OpenAI and Cursor o
 
 ### Resources
 
-https://sightlinemac.com/resources/, updated 2026-12-09
+https://sightlinemac.com/resources/, updated 2026-12-13
 
 Guides, use cases and offers for Sightline, the screenshot and screen recording app for Mac.
 
-[   Screen recording Trim and cut a screen recording on your Mac How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later. Read →  ](https://sightlinemac.com/trim-screen-recording-mac/) [   Screen recording Blur part of a screen recording on your Mac How to blur part of a screen recording on a Mac. Draw one blur over an email or a name in Sightline’s video editor, and it follows the text while the page scrolls. Or let your AI agent blur every email, password and key. Read →  ](https://sightlinemac.com/blur-screen-recording-mac/) [   Screenshots Blur part of a screenshot on your Mac How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share. Read →  ](https://sightlinemac.com/blur-screenshot-mac/) [   Comparison Shottr alternative for Mac with screen recording: Sightline vs Shottr A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents and measuring, with sources, checked on 2 December 2026. Read →  ](https://sightlinemac.com/shottr-alternative/) [   Screenshots Take a scrolling screenshot on your Mac How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once. Read →  ](https://sightlinemac.com/scrolling-screenshot-mac/) [   Comparison CleanShot X alternative for Mac: Sightline vs CleanShot X A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026. Read →  ](https://sightlinemac.com/cleanshot-x-alternative/) [   Screen recording Screen recording with webcam on your Mac Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor. Read →  ](https://sightlinemac.com/screen-recording-with-webcam-mac/) [   AI agents Give Codex screenshots on your Mac Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again. Read →  ](https://sightlinemac.com/codex-screenshots/) [   AI agents A screenshot MCP server for Claude Code, Codex and Cursor Sightline is a Mac screenshot app with a screenshot MCP server built in. Claude Code, Claude Desktop, Codex, Cursor or any MCP client can capture, read, mark up and record your screen, all on your Mac. Read →  ](https://sightlinemac.com/mcp-screenshot-server/) [   AI agents Let Claude Code see your Mac screen Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it. Read →  ](https://sightlinemac.com/claude-code-screenshots/) [   Design QA Compare your app with the design on your Mac Pin the design over your running app and Sightline numbers every spot that differs, says whether it moved, is missing or looks different, and keeps checking while you fix it. Read →  ](https://sightlinemac.com/compare-design-with-app/) [   Offers Black Friday: 3 months of Sightline Pro free Two App Store offer codes: SIGHTLINEEARLY gives 3 months of the yearly plan free, then $24.99/year. SIGHTLINELIFEDISCOUNT26 gets lifetime for $22.99 instead of $29.99. Read →  ](https://sightlinemac.com/black-friday/)
+[   Screen recording Crop a screen recording on your Mac How to crop a screen recording on a Mac. Cut away the menu bar, the Dock or a sidebar in Sightline’s video editor, pick a shape like 16:9, 1:1 or 9:16 for Shorts, and export the cropped video as MP4, MOV or GIF. Read →  ](https://sightlinemac.com/crop-screen-recording-mac/) [   Screen recording Trim and cut a screen recording on your Mac How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later. Read →  ](https://sightlinemac.com/trim-screen-recording-mac/) [   Screen recording Blur part of a screen recording on your Mac How to blur part of a screen recording on a Mac. Draw one blur over an email or a name in Sightline’s video editor, and it follows the text while the page scrolls. Or let your AI agent blur every email, password and key. Read →  ](https://sightlinemac.com/blur-screen-recording-mac/) [   Screenshots Blur part of a screenshot on your Mac How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share. Read →  ](https://sightlinemac.com/blur-screenshot-mac/) [   Comparison Shottr alternative for Mac with screen recording: Sightline vs Shottr A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents and measuring, with sources, checked on 2 December 2026. Read →  ](https://sightlinemac.com/shottr-alternative/) [   Screenshots Take a scrolling screenshot on your Mac How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once. Read →  ](https://sightlinemac.com/scrolling-screenshot-mac/) [   Comparison CleanShot X alternative for Mac: Sightline vs CleanShot X A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026. Read →  ](https://sightlinemac.com/cleanshot-x-alternative/) [   Screen recording Screen recording with webcam on your Mac Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor. Read →  ](https://sightlinemac.com/screen-recording-with-webcam-mac/) [   AI agents Give Codex screenshots on your Mac Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again. Read →  ](https://sightlinemac.com/codex-screenshots/) [   AI agents A screenshot MCP server for Claude Code, Codex and Cursor Sightline is a Mac screenshot app with a screenshot MCP server built in. Claude Code, Claude Desktop, Codex, Cursor or any MCP client can capture, read, mark up and record your screen, all on your Mac. Read →  ](https://sightlinemac.com/mcp-screenshot-server/) [   AI agents Let Claude Code see your Mac screen Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it. Read →  ](https://sightlinemac.com/claude-code-screenshots/) [   Design QA Compare your app with the design on your Mac Pin the design over your running app and Sightline numbers every spot that differs, says whether it moved, is missing or looks different, and keeps checking while you fix it. Read →  ](https://sightlinemac.com/compare-design-with-app/) [   Offers Black Friday: 3 months of Sightline Pro free Two App Store offer codes: SIGHTLINEEARLY gives 3 months of the yearly plan free, then $24.99/year. SIGHTLINELIFEDISCOUNT26 gets lifetime for $22.99 instead of $29.99. Read →  ](https://sightlinemac.com/black-friday/)
 
 
 ### Screen recording with webcam on your Mac
