@@ -27,7 +27,7 @@ image-alt: Description of the share image, needed with image
 </x-section>
 ```
 
-Build the content from the components in `_pages/_components`: `x-deal`, `x-section`, `x-steps`, `x-checks`, `x-image`, `x-code`, `x-faq` and `x-question`. The comment at the top of each file lists its attributes, `_pages/black-friday.en.html` shows most of them and `_pages/claude-code-screenshots.en.html` shows `x-code`. A new component is one HTML file there with `{{attribute}}` and `{{content}}` placeholders, plus its CSS in `styles.css`.
+Build the content from the components in `_pages/_components`: `x-deal`, `x-section`, `x-steps`, `x-checks`, `x-image`, `x-code`, `x-faq` and `x-question`. The comment at the top of each file lists its attributes, `_pages/claude-code-screenshots.en.html` shows most of them, including `x-code`. A new component is one HTML file there with `{{attribute}}` and `{{content}}` placeholders, plus its CSS in `styles.css`.
 
 Run `./build.sh`. It fills in the components, adds nav, footer, meta tags and structured data from `_pages/_layout.html`, links the English and German version, adds the page to `sitemap.xml`, `llms.txt` and `llms-full.txt`, and turns every `x-question` into FAQ structured data. It also lists every page as a card on `/resources/` and `/de/resources/`, with a filter by topic, and adds related pages at the end of each page. `design/share-image.sh` makes the share image of a page, which is also its card picture. It stops with an error for a missing field, a wrong component attribute, a share image in the wrong size or a taken slug, and warns about pages that miss share data or are not in the sitemap or `llms.txt`.
 

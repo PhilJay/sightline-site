@@ -24,7 +24,8 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 - [About](https://sightlinemac.com/about/): who makes Sightline, what stays on your Mac, where to get it and what it costs
 - [Contact](https://sightlinemac.com/contact/): email for questions, bug reports, feature ideas and press requests
 - [MCP server card](https://sightlinemac.com/.well-known/mcp/server-card.json): the MCP server's name, version and how a client starts it locally over stdio
-- [OpenAPI description](https://sightlinemac.com/openapi.json): the read-only public files of this website (llms.txt, llms-full.txt, sitemap, MCP server card). Sightline has no cloud API; agents control it through the local MCP server or sightline-cli
+- [Site facts as JSON](https://sightlinemac.com/api/v1/site.json): version, requirements, pricing and how agents connect, as JSON
+- [OpenAPI description](https://sightlinemac.com/openapi.json): the read-only public files of this website (site facts JSON, llms.txt, llms-full.txt, sitemap, discovery files). Sightline has no cloud API; agents control it through the local MCP server or sightline-cli
 
 ## Screenshots and the screenshot editor
 
@@ -89,7 +90,6 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 
 ## Pages
 
-- [Black Friday: 3 months of Sightline Pro free](https://sightlinemac.com/black-friday/): Two App Store offer codes: SIGHTLINEEARLY gives 3 months of the yearly plan free, then $24.99/year. SIGHTLINELIFEDISCOUNT26 gets lifetime for $22.99 instead of $29.99.
 - [Blur part of a screen recording on your Mac](https://sightlinemac.com/blur-screen-recording-mac/): How to blur part of a screen recording on a Mac. Draw one blur over an email or a name in Sightline’s video editor, and it follows the text while the page scrolls. Or let your AI agent blur every email, password and key.
 - [Blur part of a screenshot on your Mac](https://sightlinemac.com/blur-screenshot-mac/): How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share.
 - [Let Claude Code see your Mac screen](https://sightlinemac.com/claude-code-screenshots/): Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it.
