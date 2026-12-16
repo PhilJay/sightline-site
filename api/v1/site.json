@@ -1,0 +1,79 @@
+{
+  "name": "Sightline",
+  "tagline": "The screenshot and recording app for Mac",
+  "description": "Sightline is a screenshot app, screen recorder and screencast editor for Mac, with a built in MCP server and CLI so AI agents like Claude Code, Claude Desktop and Codex can take screenshots, record the screen and annotate on the Mac. Everything stays on the Mac, with no account.",
+  "version": "2.1.0",
+  "platform": "macOS",
+  "system_requirements": {
+    "minimum_macos": "14",
+    "screen_recording_minimum_macos": "15"
+  },
+  "languages": [
+    "en",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "nl",
+    "pt-BR"
+  ],
+  "developer": {
+    "name": "Philipp Jahoda",
+    "location": "Linz, Austria"
+  },
+  "download_url": "https://apps.apple.com/app/sightline/id6812521593",
+  "pricing": {
+    "currency": "USD",
+    "note": "US prices. The download is free; prices can differ by App Store country.",
+    "plans": [
+      {
+        "name": "Sightline",
+        "price": 0,
+        "billing": "free download"
+      },
+      {
+        "name": "Sightline Pro, lifetime",
+        "price": 29.99,
+        "billing": "paid once"
+      },
+      {
+        "name": "Sightline Pro, monthly",
+        "price": 3.99,
+        "billing": "per month"
+      },
+      {
+        "name": "Sightline Pro, yearly",
+        "price": 24.99,
+        "billing": "per year"
+      }
+    ],
+    "pro_trial_days": 7
+  },
+  "agent_access": {
+    "mcp": {
+      "transport": "stdio",
+      "command": "/Applications/Sightline.app/Contents/MacOS/sightline-cli",
+      "args": [
+        "mcp"
+      ],
+      "docs": "https://sightlinemac.com/docs/mcp/"
+    },
+    "cli": {
+      "command": "/Applications/Sightline.app/Contents/MacOS/sightline-cli",
+      "docs": "https://sightlinemac.com/docs/cli/"
+    },
+    "note": "Agent access is off until it is turned on in Settings > AI Agents, each agent asks for permission the first time, and it is part of Sightline Pro or its 7 day trial."
+  },
+  "links": {
+    "website": "https://sightlinemac.com/",
+    "docs": "https://sightlinemac.com/docs/",
+    "llms_txt": "https://sightlinemac.com/llms.txt",
+    "llms_full_txt": "https://sightlinemac.com/llms-full.txt",
+    "mcp_server_card": "https://sightlinemac.com/.well-known/mcp/server-card.json",
+    "about": "https://sightlinemac.com/about/",
+    "contact": "https://sightlinemac.com/contact/",
+    "privacy": "https://sightlinemac.com/privacy.html"
+  }
+}

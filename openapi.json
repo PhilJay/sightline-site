@@ -4,11 +4,15 @@
     "title": "Sightline website files",
     "version": "1.0.0",
     "summary": "Read-only public files of sightlinemac.com for AI agents and tools.",
-    "description": "The public, read-only files of sightlinemac.com that describe Sightline, the screenshot and screen recording app for Mac: the llms.txt summary, the full plain text description, the sitemap and the MCP server card. No authentication, served as static files. Sightline has no cloud API and no accounts. Agents control Sightline on the Mac through its local MCP server (`/Applications/Sightline.app/Contents/MacOS/sightline-cli mcp`, stdio) or the sightline-cli command line tool, see https://sightlinemac.com/docs/mcp/ and https://sightlinemac.com/docs/cli/.",
+    "description": "The public, read-only files of sightlinemac.com that describe Sightline, the screenshot and screen recording app for Mac: site and pricing facts as JSON, the llms.txt summary, the full plain text description, the sitemap, and the MCP and API discovery files. No authentication, served as static files over GET and HEAD. Sightline has no cloud API and no accounts. Agents control Sightline on the Mac through its local MCP server (/Applications/Sightline.app/Contents/MacOS/sightline-cli mcp, stdio) or the sightline-cli command line tool, see https://sightlinemac.com/docs/mcp/ and https://sightlinemac.com/docs/cli/.\n\nVersioning: JSON under /api/ carries the major version in its path (/api/v1/). A new major version gets a new path, and the previous one stays available for at least 6 months after a deprecation notice in this description and in llms.txt. Nothing is deprecated today.\n\nErrors: a missing file returns HTTP 404, and 405 for methods other than GET and HEAD. Requests that ask for JSON receive an RFC 9457 application/problem+json body with type, title, status, detail, code and resolution.",
     "contact": {
       "name": "Philipp Jahoda",
       "email": "philjay.librarysup@gmail.com",
       "url": "https://sightlinemac.com/contact/"
+    },
+    "license": {
+      "name": "Sightline terms of use",
+      "url": "https://sightlinemac.com/terms.html"
     }
   },
   "externalDocs": {
@@ -28,6 +32,266 @@
     }
   ],
   "paths": {
+    "/api/v1/site.json": {
+      "get": {
+        "operationId": "getSiteInfoV1",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get Sightline facts as JSON",
+        "description": "Name, current version, system requirements, languages, developer, download link, pricing with the lifetime option first, how agents connect, and links to the docs.",
+        "responses": {
+          "200": {
+            "description": "The JSON document.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SiteInfo"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file at this path. The body is JSON when the request asks for JSON.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "The host could not serve the file.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/mcp/server-card.json": {
+      "get": {
+        "operationId": "getMcpServerCard",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get the MCP server card",
+        "description": "Describes Sightline's MCP server: its name, version, docs and how a client starts it locally over stdio.",
+        "responses": {
+          "200": {
+            "description": "The JSON document.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServerCard"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file at this path. The body is JSON when the request asks for JSON.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "The host could not serve the file.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/ai-catalog.json": {
+      "get": {
+        "operationId": "getAiCatalog",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get the AI catalog",
+        "description": "Lists the MCP server card so agents can discover Sightline's MCP server.",
+        "responses": {
+          "200": {
+            "description": "The JSON document.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AiCatalog"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file at this path. The body is JSON when the request asks for JSON.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "The host could not serve the file.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/api-catalog": {
+      "get": {
+        "operationId": "getApiCatalog",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get the RFC 9727 API catalog",
+        "description": "Linkset that points to this OpenAPI description, the JSON files it describes and the docs.",
+        "responses": {
+          "200": {
+            "description": "The JSON document.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiCatalog"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file at this path. The body is JSON when the request asks for JSON.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "The host could not serve the file.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "operationId": "getOpenApiSpec",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get this OpenAPI description",
+        "description": "This OpenAPI document.",
+        "responses": {
+          "200": {
+            "description": "The JSON document.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OpenApiDocument"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file at this path. The body is JSON when the request asks for JSON.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "The host could not serve the file.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/llms.txt": {
       "get": {
         "operationId": "getLlmsTxt",
@@ -43,13 +307,40 @@
               "text/plain": {
                 "schema": {
                   "type": "string",
-                  "description": "Markdown text"
+                  "description": "The file contents"
                 }
               }
             }
           },
           "404": {
-            "$ref": "#/components/responses/NotFound"
+            "description": "No file at this path. The body is JSON when the request asks for JSON.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "The host could not serve the file.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
           }
         }
       }
@@ -69,13 +360,40 @@
               "text/plain": {
                 "schema": {
                   "type": "string",
-                  "description": "Markdown text"
+                  "description": "The file contents"
                 }
               }
             }
           },
           "404": {
-            "$ref": "#/components/responses/NotFound"
+            "description": "No file at this path. The body is JSON when the request asks for JSON.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "The host could not serve the file.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
           }
         }
       }
@@ -95,78 +413,257 @@
               "application/xml": {
                 "schema": {
                   "type": "string",
-                  "description": "Sitemap XML"
+                  "description": "The file contents"
                 }
               }
             }
           },
           "404": {
-            "$ref": "#/components/responses/NotFound"
-          }
-        }
-      }
-    },
-    "/.well-known/mcp/server-card.json": {
-      "get": {
-        "operationId": "getMcpServerCard",
-        "tags": [
-          "Website"
-        ],
-        "summary": "Get the MCP server card",
-        "description": "Describes Sightline's MCP server: its name, version, docs and how a client starts it locally over stdio.",
-        "responses": {
-          "200": {
-            "description": "The MCP server card.",
+            "description": "No file at this path. The body is JSON when the request asks for JSON.",
             "content": {
-              "application/json": {
+              "application/problem+json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ServerCard"
+                  "$ref": "#/components/schemas/ProblemDetails"
                 }
               }
             }
           },
-          "404": {
-            "$ref": "#/components/responses/NotFound"
+          "405": {
+            "description": "Only GET and HEAD are supported.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "The host could not serve the file.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
           }
         }
       }
     }
   },
   "components": {
-    "responses": {
-      "NotFound": {
-        "description": "The file does not exist.",
-        "content": {
-          "text/html": {
-            "schema": {
+    "schemas": {
+      "ProblemDetails": {
+        "type": "object",
+        "description": "RFC 9457 problem details.",
+        "required": [
+          "type",
+          "title",
+          "status",
+          "detail",
+          "code",
+          "resolution"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "format": "uri",
+            "description": "Problem type URI, about:blank when none"
+          },
+          "title": {
+            "type": "string",
+            "description": "Short summary of the problem"
+          },
+          "status": {
+            "type": "integer",
+            "minimum": 400,
+            "maximum": 599,
+            "description": "HTTP status code"
+          },
+          "detail": {
+            "type": "string",
+            "description": "What went wrong for this request"
+          },
+          "instance": {
+            "type": "string",
+            "description": "The requested path"
+          },
+          "code": {
+            "type": "string",
+            "enum": [
+              "not_found",
+              "method_not_allowed",
+              "server_error"
+            ],
+            "description": "Stable machine-readable error code"
+          },
+          "resolution": {
+            "type": "string",
+            "description": "How to fix the request"
+          }
+        }
+      },
+      "SiteInfo": {
+        "type": "object",
+        "required": [
+          "name",
+          "description",
+          "version",
+          "download_url",
+          "pricing"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "tagline": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string",
+            "description": "Current version of the Sightline app"
+          },
+          "platform": {
+            "type": "string"
+          },
+          "system_requirements": {
+            "type": "object",
+            "properties": {
+              "minimum_macos": {
+                "type": "string"
+              },
+              "screen_recording_minimum_macos": {
+                "type": "string"
+              }
+            }
+          },
+          "languages": {
+            "type": "array",
+            "items": {
               "type": "string"
+            }
+          },
+          "developer": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "location": {
+                "type": "string"
+              }
+            }
+          },
+          "download_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "pricing": {
+            "type": "object",
+            "properties": {
+              "currency": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "plans": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "price": {
+                      "type": "number"
+                    },
+                    "billing": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "pro_trial_days": {
+                "type": "integer"
+              }
+            }
+          },
+          "agent_access": {
+            "type": "object",
+            "properties": {
+              "mcp": {
+                "type": "object",
+                "properties": {
+                  "transport": {
+                    "type": "string"
+                  },
+                  "command": {
+                    "type": "string"
+                  },
+                  "args": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "docs": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              },
+              "cli": {
+                "type": "object",
+                "properties": {
+                  "command": {
+                    "type": "string"
+                  },
+                  "docs": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          },
+          "links": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "format": "uri"
             }
           }
         }
-      }
-    },
-    "schemas": {
+      },
       "ServerCard": {
         "type": "object",
         "required": [
           "name",
-          "title",
           "description",
           "version"
         ],
         "properties": {
+          "$schema": {
+            "type": "string",
+            "format": "uri"
+          },
           "name": {
             "type": "string",
-            "description": "Server name in reverse DNS form",
-            "example": "io.github.PhilJay/sightline"
+            "description": "Server name in reverse DNS form"
           },
           "title": {
-            "type": "string",
-            "description": "Display name"
+            "type": "string"
           },
           "description": {
-            "type": "string",
-            "description": "What the server does"
+            "type": "string"
           },
           "version": {
             "type": "string",
@@ -174,12 +671,10 @@
           },
           "websiteUrl": {
             "type": "string",
-            "format": "uri",
-            "description": "Docs for the MCP server"
+            "format": "uri"
           },
           "repository": {
             "type": "object",
-            "description": "Public repository with setup instructions",
             "properties": {
               "source": {
                 "type": "string"
@@ -196,7 +691,167 @@
             "additionalProperties": true
           }
         }
+      },
+      "AiCatalog": {
+        "type": "object",
+        "required": [
+          "specVersion",
+          "entries"
+        ],
+        "properties": {
+          "specVersion": {
+            "type": "string"
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "identifier": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          }
+        }
+      },
+      "ApiCatalog": {
+        "type": "object",
+        "required": [
+          "linkset"
+        ],
+        "properties": {
+          "linkset": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "anchor": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "item": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "href"
+                    ],
+                    "properties": {
+                      "href": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Media type of the linked resource"
+                      }
+                    }
+                  }
+                },
+                "service-desc": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "href"
+                    ],
+                    "properties": {
+                      "href": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Media type of the linked resource"
+                      }
+                    }
+                  }
+                },
+                "service-doc": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "href"
+                    ],
+                    "properties": {
+                      "href": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Media type of the linked resource"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "OpenApiDocument": {
+        "type": "object",
+        "required": [
+          "openapi",
+          "info",
+          "paths"
+        ],
+        "properties": {
+          "openapi": {
+            "type": "string"
+          },
+          "info": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              }
+            }
+          },
+          "servers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          },
+          "paths": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "components": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
       }
     }
-  }
+  },
+  "x-api-lifecycle": {
+    "current_major_version": "v1",
+    "versioning": "Major version in the URL path for JSON under /api/",
+    "deprecation_policy": "A deprecated major version stays available for at least 6 months after notice in info.description and llms.txt."
+  },
+  "security": []
 }

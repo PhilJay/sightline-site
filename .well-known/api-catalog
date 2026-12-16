@@ -1,7 +1,33 @@
 {
   "linkset": [
     {
-      "anchor": "https://sightlinemac.com/",
+      "anchor": "https://sightlinemac.com/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://sightlinemac.com/api/v1/site.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://sightlinemac.com/.well-known/mcp/server-card.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://sightlinemac.com/.well-known/ai-catalog.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://sightlinemac.com/llms.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://sightlinemac.com/llms-full.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://sightlinemac.com/sitemap.xml",
+          "type": "application/xml"
+        }
+      ],
       "service-desc": [
         {
           "href": "https://sightlinemac.com/openapi.json",

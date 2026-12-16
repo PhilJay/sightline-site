@@ -5,6 +5,9 @@ GitHub Pages serves the site as static files and can't change response headers. 
 - **Markdown on the home page:** a request with `Accept: text/markdown` for `/` gets `/llms.txt` with `Content-Type: text/markdown` and `Vary: Accept`. Browsers still get the HTML page.
 - **Markdown 404s:** a missing page requested as Markdown gets status 404 with a short Markdown body that links to the docs, llms.txt and the sitemap.
 - **JSON 404s:** a missing page requested as JSON gets status 404 with an RFC 9457 `application/problem+json` body.
+- **JSON errors under /api/:** any missing path under `/api/` gets the same 404 `application/problem+json` body, whatever the Accept header. Methods other than GET and HEAD on `/api/` or with JSON accepted get 405 with a problem body. The body has `type`, `title`, `status`, `detail`, `instance`, `code` and `resolution`.
+- **Rate limit headers:** JSON files, the API catalog and JSON errors carry `RateLimit-Policy`, `RateLimit`, `RateLimit-Limit`, `RateLimit-Remaining` and `RateLimit-Reset`. The files are static and public; the stated limit of 1000 requests a minute is a courtesy figure.
+- **API catalog type:** `/.well-known/api-catalog` is served as `application/linkset+json` with the RFC 9727 profile.
 - `Vary: Accept` on every HTML response.
 
 Everything else passes through unchanged. The folder is not deployed with the site.
@@ -26,6 +29,9 @@ curl -sS -i -H 'Accept: text/markdown' https://sightlinemac.com/          # 200,
 curl -sS -i -H 'Accept: text/html' https://sightlinemac.com/ | head -20    # 200, text/html, Vary: Accept
 curl -sS -i -H 'Accept: text/markdown' https://sightlinemac.com/nothing-here  # 404, text/markdown body
 curl -sS -i -H 'Accept: application/json' https://sightlinemac.com/nothing-here  # 404, application/problem+json
+curl -sS -i https://sightlinemac.com/api/v1/nothing-here              # 404, application/problem+json, RateLimit headers
+curl -sS -i https://sightlinemac.com/api/v1/site.json                    # 200, application/json, RateLimit headers
+curl -sS -i https://sightlinemac.com/.well-known/api-catalog             # 200, application/linkset+json
 ```
 
 Then rescan at https://is-agentic.com/scan/sightlinemac.com.
