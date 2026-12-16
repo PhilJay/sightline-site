@@ -27,11 +27,13 @@ jobs:
       - name: Collect the published files
         run: |
           rsync -a ./ _site/ \
-            --exclude='.*' --exclude='/_site' --exclude='/_pages' --exclude='/design' \
+            --include='/.well-known/***' --exclude='.*' --exclude='/cloudflare' --exclude='/_site' --exclude='/_pages' --exclude='/design' \
             --exclude='/build.py' --exclude='/build.sh' --exclude='/*.md'
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          # Keeps .well-known/ (MCP server card, AI and API catalogs) in the artifact.
+          include-hidden-files: true
 
   deploy:
     needs: build

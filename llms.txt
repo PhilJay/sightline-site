@@ -2,7 +2,7 @@
 
 > Sightline is a screenshot app, screen recorder and screencast editor for Mac, with a built in MCP server and CLI so AI agents like Claude Code, Claude Desktop and Codex can take screenshots, record the screen and annotate on your Mac. Capture anything from the menu bar, polish it in an image and video editor, and keep everything on the Mac, with no account.
 
-Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and adds a screenshot editor, scrolling screenshots, text recognition (OCR), pins, a history, screen recording with sound, voice and keystrokes, a video editor for screencasts and an MCP integration for AI coding agents. It is sold in the Mac App Store, needs macOS 14 or later, and is available in English, German, Spanish, French, Italian, Japanese, Korean, Dutch and Brazilian Portuguese. The current version is 2.0.
+Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and adds a screenshot editor, scrolling screenshots, text recognition (OCR), pins, a history, screen recording with sound, voice and keystrokes, a video editor for screencasts and an MCP integration for AI coding agents. It is sold in the Mac App Store, needs macOS 14 or later, and is available in English, German, Spanish, French, Italian, Japanese, Korean, Dutch and Brazilian Portuguese. The current version is 2.1.
 
 ## Links
 
@@ -21,6 +21,10 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 - [Docs: Permissions and privacy](https://sightlinemac.com/docs/privacy/): which macOS permissions Sightline asks for and why, and what stays on your Mac
 - [MCP setup for AI agents](https://github.com/PhilJay/sightline-mcp): connect Claude Code, Codex and other MCP clients, with every tool and its options
 - [Privacy policy](https://sightlinemac.com/privacy.html)
+- [About](https://sightlinemac.com/about/): who makes Sightline, what stays on your Mac, where to get it and what it costs
+- [Contact](https://sightlinemac.com/contact/): email for questions, bug reports, feature ideas and press requests
+- [MCP server card](https://sightlinemac.com/.well-known/mcp/server-card.json): the MCP server's name, version and how a client starts it locally over stdio
+- [OpenAPI description](https://sightlinemac.com/openapi.json): the read-only public files of this website (llms.txt, llms-full.txt, sitemap, MCP server card). Sightline has no cloud API; agents control it through the local MCP server or sightline-cli
 
 ## Screenshots and the screenshot editor
 

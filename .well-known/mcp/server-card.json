@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.PhilJay/sightline",
+  "title": "Sightline",
+  "description": "Lets AI agents capture, read, mark up, record and edit the Mac screen, locally over stdio.",
+  "version": "2.1.0",
+  "websiteUrl": "https://sightlinemac.com/docs/mcp/",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/PhilJay/sightline-mcp"
+  },
+  "_meta": {
+    "com.sightlinemac/local-server": {
+      "transport": "stdio",
+      "command": "/Applications/Sightline.app/Contents/MacOS/sightline-cli",
+      "args": [
+        "mcp"
+      ],
+      "install": "https://apps.apple.com/app/sightline/id6812521593",
+      "requirements": "Sightline from the Mac App Store on macOS 14 or later (recording needs macOS 15), running, with Settings > AI Agents > Allow AI agents to use Sightline turned on. Agent access is part of Sightline Pro or its 7 day trial. Each agent asks for permission the first time.",
+      "docs": "https://sightlinemac.com/docs/mcp/",
+      "cli": "https://sightlinemac.com/docs/cli/"
+    }
+  }
+}
