@@ -1,0 +1,202 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Sightline website files",
+    "version": "1.0.0",
+    "summary": "Read-only public files of sightlinemac.com for AI agents and tools.",
+    "description": "The public, read-only files of sightlinemac.com that describe Sightline, the screenshot and screen recording app for Mac: the llms.txt summary, the full plain text description, the sitemap and the MCP server card. No authentication, served as static files. Sightline has no cloud API and no accounts. Agents control Sightline on the Mac through its local MCP server (`/Applications/Sightline.app/Contents/MacOS/sightline-cli mcp`, stdio) or the sightline-cli command line tool, see https://sightlinemac.com/docs/mcp/ and https://sightlinemac.com/docs/cli/.",
+    "contact": {
+      "name": "Philipp Jahoda",
+      "email": "philjay.librarysup@gmail.com",
+      "url": "https://sightlinemac.com/contact/"
+    }
+  },
+  "externalDocs": {
+    "description": "Sightline docs",
+    "url": "https://sightlinemac.com/docs/"
+  },
+  "servers": [
+    {
+      "url": "https://sightlinemac.com",
+      "description": "Static website on GitHub Pages"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Website",
+      "description": "Static files that describe Sightline"
+    }
+  ],
+  "paths": {
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsTxt",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get the llms.txt summary of Sightline",
+        "description": "Markdown summary of Sightline for AI assistants: what the app does, when to use it, links to every docs page and topic page, pricing and privacy.",
+        "responses": {
+          "200": {
+            "description": "The llms.txt file as Markdown text.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string",
+                  "description": "Markdown text"
+                }
+              }
+            }
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getLlmsFullTxt",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get the full plain text description of Sightline",
+        "description": "Every feature, every MCP tool with its main arguments, the FAQ answers and every topic page of the website in one Markdown text file.",
+        "responses": {
+          "200": {
+            "description": "The llms-full.txt file as Markdown text.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string",
+                  "description": "Markdown text"
+                }
+              }
+            }
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          }
+        }
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "operationId": "getSitemap",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get the XML sitemap",
+        "description": "Every public page of sightlinemac.com in English and German, with its last modified date.",
+        "responses": {
+          "200": {
+            "description": "The sitemap in the sitemaps.org XML format.",
+            "content": {
+              "application/xml": {
+                "schema": {
+                  "type": "string",
+                  "description": "Sitemap XML"
+                }
+              }
+            }
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          }
+        }
+      }
+    },
+    "/.well-known/mcp/server-card.json": {
+      "get": {
+        "operationId": "getMcpServerCard",
+        "tags": [
+          "Website"
+        ],
+        "summary": "Get the MCP server card",
+        "description": "Describes Sightline's MCP server: its name, version, docs and how a client starts it locally over stdio.",
+        "responses": {
+          "200": {
+            "description": "The MCP server card.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServerCard"
+                }
+              }
+            }
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "responses": {
+      "NotFound": {
+        "description": "The file does not exist.",
+        "content": {
+          "text/html": {
+            "schema": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "schemas": {
+      "ServerCard": {
+        "type": "object",
+        "required": [
+          "name",
+          "title",
+          "description",
+          "version"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Server name in reverse DNS form",
+            "example": "io.github.PhilJay/sightline"
+          },
+          "title": {
+            "type": "string",
+            "description": "Display name"
+          },
+          "description": {
+            "type": "string",
+            "description": "What the server does"
+          },
+          "version": {
+            "type": "string",
+            "description": "Version of the Sightline app that ships the server"
+          },
+          "websiteUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "Docs for the MCP server"
+          },
+          "repository": {
+            "type": "object",
+            "description": "Public repository with setup instructions",
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          },
+          "_meta": {
+            "type": "object",
+            "description": "How to start the local stdio server",
+            "additionalProperties": true
+          }
+        }
+      }
+    }
+  }
+}

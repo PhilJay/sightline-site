@@ -48,6 +48,14 @@
     <loc>https://sightlinemac.com/docs/privacy/</loc>
     <lastmod>2026-11-07</lastmod>
   </url>
+  <url>
+    <loc>https://sightlinemac.com/about/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/contact/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
   <!-- pages from _pages/, written by build.sh -->
   <url>
     <loc>https://sightlinemac.com/black-friday/</loc>

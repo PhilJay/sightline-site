@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://sightlinemac.com/",
+      "service-desc": [
+        {
+          "href": "https://sightlinemac.com/openapi.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://sightlinemac.com/docs/",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}
