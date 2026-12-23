@@ -155,13 +155,13 @@
   </url>
   <url>
     <loc>https://sightlinemac.com/resources/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
   <url>
     <loc>https://sightlinemac.com/de/resources/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
@@ -176,6 +176,18 @@
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/screen-recording-to-gif-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/screen-recording-to-gif-mac/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/screen-recording-with-audio-mac/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/screen-recording-with-audio-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/screen-recording-with-audio-mac/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/de/screen-recording-with-audio-mac/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/screen-recording-with-audio-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/screen-recording-with-audio-mac/"/>
   </url>
   <url>
     <loc>https://sightlinemac.com/screen-recording-with-webcam-mac/</loc>
