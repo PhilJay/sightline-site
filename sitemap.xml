@@ -155,13 +155,13 @@
   </url>
   <url>
     <loc>https://sightlinemac.com/resources/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
   <url>
     <loc>https://sightlinemac.com/de/resources/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
@@ -248,6 +248,18 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/trim-screen-recording-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/trim-screen-recording-mac/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/zoom-on-clicks-screen-recording-mac/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/zoom-on-clicks-screen-recording-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/zoom-on-clicks-screen-recording-mac/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/de/zoom-on-clicks-screen-recording-mac/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/zoom-on-clicks-screen-recording-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/zoom-on-clicks-screen-recording-mac/"/>
   </url>
   <!-- end pages -->
 </urlset>
