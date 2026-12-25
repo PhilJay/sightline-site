@@ -106,6 +106,7 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 - [Shottr alternative for Mac with screen recording: Sightline vs Shottr](https://sightlinemac.com/shottr-alternative/): A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents and measuring, with sources, checked on 2 December 2026.
 - [Show keystrokes in a screen recording on your Mac](https://sightlinemac.com/show-keystrokes-screen-recording-mac/): How to show keystrokes in a screen recording on a Mac. Sightline records shortcuts and typed keys as an editable Keys row, so you can switch modes, hide sensitive stretches and export MP4, MOV or GIF.
 - [Trim and cut a screen recording on your Mac](https://sightlinemac.com/trim-screen-recording-mac/): How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later.
+- [Zoom on clicks in a screen recording on your Mac](https://sightlinemac.com/zoom-on-clicks-screen-recording-mac/): How to zoom on clicks in a screen recording on a Mac. In Sightline’s video editor, Zoom on Clicks adds a smooth 2x zoom for every click or group of clicks, and every zoom stays editable afterwards.
 
 <!-- end pages -->
 
