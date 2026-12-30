@@ -687,7 +687,7 @@ If the area holds a QR code or a barcode, its content shows above the text, and 
 
 A screenshot pinned over your windows has Capture Text in its right-click menu. It reads the whole pinned picture and shows the same result.
 
-To find an older screenshot by a word in it, open History with ⌃⌥H and search by the text inside your screenshots.
+To find an older screenshot by a word in it, open History with ⌃⌥H and [search screenshots by text on your Mac](https://sightlinemac.com/search-screenshots-by-text-mac/).
 
 #### Let your agent read the screen.
 
@@ -859,11 +859,11 @@ Claude and Claude Code are trademarks of Anthropic, Codex of OpenAI and Cursor o
 
 ### Resources
 
-https://sightlinemac.com/resources/, updated 2026-12-27
+https://sightlinemac.com/resources/, updated 2026-12-30
 
 Guides, use cases and offers for Sightline, the screenshot and screen recording app for Mac.
 
-[   Screenshots Copy text from a screenshot on your Mac How to copy text from a screenshot on a Mac. Press ⇧⌘C in Sightline, drag over the text on screen, and it lands on your clipboard, ready to paste. QR codes and barcodes are read too. Read →  ](https://sightlinemac.com/copy-text-from-screenshot-mac/) [   Screen recording Zoom on clicks in a screen recording on your Mac How to zoom on clicks in a screen recording on a Mac. In Sightline’s video editor, Zoom on Clicks adds a smooth 2x zoom for every click or group of clicks, and every zoom stays editable afterwards. Read →  ](https://sightlinemac.com/zoom-on-clicks-screen-recording-mac/) [   Screen recording Screen recording with audio on your Mac How to screen record on a Mac with audio. Sightline records the sound your Mac plays and your voice from the microphone, then lets you mute, lower or raise any part of the sound in its video editor. Read →  ](https://sightlinemac.com/screen-recording-with-audio-mac/) [   Screen recording Show keystrokes in a screen recording on your Mac How to show keystrokes in a screen recording on a Mac. Sightline records shortcuts and typed keys as an editable Keys row, so you can switch modes, hide sensitive stretches and export MP4, MOV or GIF. Read →  ](https://sightlinemac.com/show-keystrokes-screen-recording-mac/) [   Screen recording Turn a screen recording into a GIF on your Mac How to convert a screen recording to a GIF on a Mac. Record with Sightline, trim, zoom, crop and blur in the video editor, then export a looping GIF at the width and frame rate you pick, with its size shown before you export. Read →  ](https://sightlinemac.com/screen-recording-to-gif-mac/) [   Screen recording Crop a screen recording on your Mac How to crop a screen recording on a Mac. Cut away the menu bar, the Dock or a sidebar in Sightline’s video editor, pick a shape like 16:9, 1:1 or 9:16 for Shorts, and export the cropped video as MP4, MOV or GIF. Read →  ](https://sightlinemac.com/crop-screen-recording-mac/) [   Screen recording Trim and cut a screen recording on your Mac How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later. Read →  ](https://sightlinemac.com/trim-screen-recording-mac/) [   Screen recording Blur part of a screen recording on your Mac How to blur part of a screen recording on a Mac. Draw one blur over an email or a name in Sightline’s video editor, and it follows the text while the page scrolls. Or let your AI agent blur every email, password and key. Read →  ](https://sightlinemac.com/blur-screen-recording-mac/) [   Screenshots Blur part of a screenshot on your Mac How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share. Read →  ](https://sightlinemac.com/blur-screenshot-mac/) [   Comparison Shottr alternative for Mac with screen recording: Sightline vs Shottr A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents and measuring, with sources, checked on 2 December 2026. Read →  ](https://sightlinemac.com/shottr-alternative/) [   Screenshots Take a scrolling screenshot on your Mac How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once. Read →  ](https://sightlinemac.com/scrolling-screenshot-mac/) [   Comparison CleanShot X alternative for Mac: Sightline vs CleanShot X A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026. Read →  ](https://sightlinemac.com/cleanshot-x-alternative/) [   Screen recording Screen recording with webcam on your Mac Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor. Read →  ](https://sightlinemac.com/screen-recording-with-webcam-mac/) [   AI agents Give Codex screenshots on your Mac Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again. Read →  ](https://sightlinemac.com/codex-screenshots/) [   AI agents A screenshot MCP server for Claude Code, Codex and Cursor Sightline is a Mac screenshot app with a screenshot MCP server built in. Claude Code, Claude Desktop, Codex, Cursor or any MCP client can capture, read, mark up and record your screen, all on your Mac. Read →  ](https://sightlinemac.com/mcp-screenshot-server/) [   AI agents Let Claude Code see your Mac screen Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it. Read →  ](https://sightlinemac.com/claude-code-screenshots/) [   Design QA Compare your app with the design on your Mac Pin the design over your running app and Sightline numbers every spot that differs, says whether it moved, is missing or looks different, and keeps checking while you fix it. Read →  ](https://sightlinemac.com/compare-design-with-app/)
+[   Screenshots Search screenshots by text on your Mac How to search screenshots by text on a Mac. Press ⌃⌥H in Sightline and type a word you remember. History finds the screenshots that contain it, entirely on your Mac. Read →  ](https://sightlinemac.com/search-screenshots-by-text-mac/) [   Screenshots Copy text from a screenshot on your Mac How to copy text from a screenshot on a Mac. Press ⇧⌘C in Sightline, drag over the text on screen, and it lands on your clipboard, ready to paste. QR codes and barcodes are read too. Read →  ](https://sightlinemac.com/copy-text-from-screenshot-mac/) [   Screen recording Zoom on clicks in a screen recording on your Mac How to zoom on clicks in a screen recording on a Mac. In Sightline’s video editor, Zoom on Clicks adds a smooth 2x zoom for every click or group of clicks, and every zoom stays editable afterwards. Read →  ](https://sightlinemac.com/zoom-on-clicks-screen-recording-mac/) [   Screen recording Screen recording with audio on your Mac How to screen record on a Mac with audio. Sightline records the sound your Mac plays and your voice from the microphone, then lets you mute, lower or raise any part of the sound in its video editor. Read →  ](https://sightlinemac.com/screen-recording-with-audio-mac/) [   Screen recording Show keystrokes in a screen recording on your Mac How to show keystrokes in a screen recording on a Mac. Sightline records shortcuts and typed keys as an editable Keys row, so you can switch modes, hide sensitive stretches and export MP4, MOV or GIF. Read →  ](https://sightlinemac.com/show-keystrokes-screen-recording-mac/) [   Screen recording Turn a screen recording into a GIF on your Mac How to convert a screen recording to a GIF on a Mac. Record with Sightline, trim, zoom, crop and blur in the video editor, then export a looping GIF at the width and frame rate you pick, with its size shown before you export. Read →  ](https://sightlinemac.com/screen-recording-to-gif-mac/) [   Screen recording Crop a screen recording on your Mac How to crop a screen recording on a Mac. Cut away the menu bar, the Dock or a sidebar in Sightline’s video editor, pick a shape like 16:9, 1:1 or 9:16 for Shorts, and export the cropped video as MP4, MOV or GIF. Read →  ](https://sightlinemac.com/crop-screen-recording-mac/) [   Screen recording Trim and cut a screen recording on your Mac How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later. Read →  ](https://sightlinemac.com/trim-screen-recording-mac/) [   Screen recording Blur part of a screen recording on your Mac How to blur part of a screen recording on a Mac. Draw one blur over an email or a name in Sightline’s video editor, and it follows the text while the page scrolls. Or let your AI agent blur every email, password and key. Read →  ](https://sightlinemac.com/blur-screen-recording-mac/) [   Screenshots Blur part of a screenshot on your Mac How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share. Read →  ](https://sightlinemac.com/blur-screenshot-mac/) [   Comparison Shottr alternative for Mac with screen recording: Sightline vs Shottr A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents and measuring, with sources, checked on 2 December 2026. Read →  ](https://sightlinemac.com/shottr-alternative/) [   Screenshots Take a scrolling screenshot on your Mac How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once. Read →  ](https://sightlinemac.com/scrolling-screenshot-mac/) [   Comparison CleanShot X alternative for Mac: Sightline vs CleanShot X A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026. Read →  ](https://sightlinemac.com/cleanshot-x-alternative/) [   Screen recording Screen recording with webcam on your Mac Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor. Read →  ](https://sightlinemac.com/screen-recording-with-webcam-mac/) [   AI agents Give Codex screenshots on your Mac Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again. Read →  ](https://sightlinemac.com/codex-screenshots/) [   AI agents A screenshot MCP server for Claude Code, Codex and Cursor Sightline is a Mac screenshot app with a screenshot MCP server built in. Claude Code, Claude Desktop, Codex, Cursor or any MCP client can capture, read, mark up and record your screen, all on your Mac. Read →  ](https://sightlinemac.com/mcp-screenshot-server/) [   AI agents Let Claude Code see your Mac screen Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it. Read →  ](https://sightlinemac.com/claude-code-screenshots/) [   Design QA Compare your app with the design on your Mac Pin the design over your running app and Sightline numbers every spot that differs, says whether it moved, is missing or looks different, and keeps checking while you fix it. Read →  ](https://sightlinemac.com/compare-design-with-app/)
 
 
 ### Turn a screen recording into a GIF on your Mac
@@ -1108,6 +1108,74 @@ In the Mac App Store version an agent can’t scroll other apps for you. It can 
 Sightline is a free download. Scrolling capture is part of Sightline Pro: 7 days free, then $29.99 once, $3.99 a month or $24.99 a year (US prices).
 
 macOS and Siri are trademarks of Apple Inc. Sightline is not affiliated with or endorsed by Apple.
+
+
+### Search screenshots by text on your Mac
+
+https://sightlinemac.com/search-screenshots-by-text-mac/, updated 2026-12-30
+
+How to search screenshots by text on a Mac. Press ⌃⌥H in Sightline and type a word you remember. History finds the screenshots that contain it, entirely on your Mac.
+
+#### How to search screenshots by text on a Mac.
+
+To search screenshots by text on a Mac, press ⌃⌥H in Sightline and type one or more words you saw in the screenshot. Sightline reads the text in every screenshot automatically, so you don’t need to remember file names or dates.
+
+#### Find a screenshot in three steps.
+
+- Open HistoryPress ⌃⌥H anywhere, or choose History… in Sightline’s menu in the menu bar.
+- Type what you rememberThe search field is ready for typing. Try an error code, a name, a price or part of a file name.
+- Use the resultPress Return to copy the selected capture, or double-click it to open the editor.
+
+Sightline is a powerful Mac app for screenshots and screen recordings, with a full image and video editor. History keeps those captures together, including your agents’ captures and screenshots you only copied.
+
+#### Searches that find it fast.
+
+Every word you type has to appear, in any order. When the text matches, the card shows that line instead of the date.
+
+- error 500 finds the screenshot of a failed request
+- inv finds invoice, because parts of words count
+- cafe finds Café, ignoring case and accents
+- 2026-10-24 finds that day’s captures by file name
+
+#### Narrow it down with filters and favorites.
+
+The filter above the grid shows All, Screenshots, Recordings or Favorites, and it works together with your search.
+
+Click the star on a card or press ⌘D to add a capture to your favorites.
+
+#### Pick up editing where you left off.
+
+With Keep saved captures editable on in Settings › Editor, an old screenshot opens with its marks, crop and Style look still editable. Pin to Screen keeps a found screenshot above your windows.
+
+[Copy text from a screenshot](https://sightlinemac.com/copy-text-from-screenshot-mac/) when you only need a few words, or read the [History documentation](https://sightlinemac.com/docs/history/) for every shortcut.
+
+#### Ask your AI agent to find it.
+
+Ask Claude Code or Codex: “Find the screenshot with error 500 I starred last week.” With [search_captures](https://sightlinemac.com/docs/mcp/#search_captures) from the built-in MCP server, your agent searches the same index.
+
+#### Questions
+
+##### Is the text uploaded anywhere?
+
+No. Text recognition runs on your Mac, and the text stays in a private index that stores up to 4000 characters per screenshot. Your files are never changed.
+
+##### Can I search screenshots I took elsewhere?
+
+Yes, if they are PNG, JPEG or WebP files placed directly in your save folder. Sightline reads them in the background while History is open.
+
+##### Can I search inside screen recordings?
+
+Recordings are found by their file name only.
+
+##### How long are copied screenshots kept?
+
+Screenshots you only copied stay in History for 7 days. Drag one into a folder, or open it with Edit and save it, to keep it.
+
+##### What does it cost?
+
+Sightline is a free download, and History shows the last 24 hours. Sightline Pro shows your whole history: try it free for 7 days, then $29.99 once, $3.99 a month or $24.99 a year (US prices).
+
+Claude Code is a trademark of Anthropic and Codex of OpenAI. Sightline is not affiliated with or endorsed by them.
 
 
 ### Shottr alternative for Mac with screen recording: Sightline vs Shottr
