@@ -20,7 +20,9 @@ SITE = 'https://sightlinemac.com'
 PAGES = ROOT / '_pages'
 LANGS = ('en', 'de')
 REQUIRED = ('title', 'description', 'updated')
-OPTIONAL = ('eyebrow', 'lead', 'expires', 'topic', 'image', 'image-alt')
+OPTIONAL = ('eyebrow', 'lead', 'expires', 'topic', 'image', 'image-alt', 'seo-title')
+TITLE_SUFFIX = ' · Sightline'
+TITLE_MAX = 60
 HUB = 'resources'
 HUB_SOURCE = 'build.py#resources'
 SHARE_SIZE = (1200, 630)
@@ -267,6 +269,21 @@ def questions(body):
     return [(plain_text(q), plain_text(a)) for q, a in found]
 
 
+def head_title(page):
+    """The <title>: the seo-title if the page sets one, else the title, plus ' · Sightline' while that stays within 60 characters."""
+    base = page.get('seo-title') or page['title']
+    if len(base + TITLE_SUFFIX) <= TITLE_MAX:
+        return base + TITLE_SUFFIX
+    if len(base) <= TITLE_MAX:
+        return base
+    fail(f'{page["source"]}: the title for <title> is {len(base)} characters, shorten seo-title to {TITLE_MAX} or fewer')
+
+
+def breadcrumb_name(page):
+    """Short name of a page in breadcrumbs: the title without the 'Sightline vs ...' or 'Sightline und ...' part."""
+    return re.split(r': Sightline (?:vs|und) ', page['title'])[0]
+
+
 def structured_data(page):
     graph = [
         {
@@ -290,6 +307,16 @@ def structured_data(page):
             'downloadUrl': 'https://apps.apple.com/app/sightline/id6812521593',
         },
     ]
+    home = 'Startseite' if page['lang'] == 'de' else 'Sightline'
+    home_url = SITE + ('/de/' if page['lang'] == 'de' else '/')
+    graph.append({
+        '@type': 'BreadcrumbList',
+        '@id': page['url'] + '#breadcrumb',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': home, 'item': home_url},
+            {'@type': 'ListItem', 'position': 2, 'name': breadcrumb_name(page), 'item': page['url']},
+        ],
+    })
     faq = questions(page['body'])
     if faq:
         graph.append({
@@ -342,6 +369,7 @@ def render(page, pages, layout, strings):
         'mark': MARK.format(page['source']),
         'lang': page['lang'],
         'title': html.escape(page['title']),
+        'head_title': html.escape(head_title(page)),
         'description': html.escape(page['description']),
         'lead': html.escape(page.get('lead') or page['description']),
         'url': page['url'],
