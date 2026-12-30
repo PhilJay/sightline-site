@@ -167,13 +167,13 @@
   </url>
   <url>
     <loc>https://sightlinemac.com/resources/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
   <url>
     <loc>https://sightlinemac.com/de/resources/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/resources/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/resources/"/>
   </url>
@@ -224,6 +224,18 @@
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/scrolling-screenshot-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/scrolling-screenshot-mac/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/search-screenshots-by-text-mac/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/search-screenshots-by-text-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/search-screenshots-by-text-mac/"/>
+  </url>
+  <url>
+    <loc>https://sightlinemac.com/de/search-screenshots-by-text-mac/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sightlinemac.com/search-screenshots-by-text-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sightlinemac.com/de/search-screenshots-by-text-mac/"/>
   </url>
   <url>
     <loc>https://sightlinemac.com/shottr-alternative/</loc>
