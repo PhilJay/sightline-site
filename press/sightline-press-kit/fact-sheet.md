@@ -5,9 +5,9 @@ Sightline is a screenshot and screen recording app for the Mac with an image and
 ## Facts
 
 - Developer: Philipp Jahoda, indie developer from Austria
-- Released: 22 September 2026 on the Mac App Store, current version 2.0.1
+- Released: 22 September 2026 on the Mac App Store, current version 2.1.1
 - Platform: macOS 14 or later, recording needs macOS 15
-- Price: free download with area and full screen capture. Sightline Pro: 7 days free, then $3.99 a month, $24.99 a year or $29.99 once
+- Price: free download with area and full screen capture. Sightline Pro: 7 days free, then $29.99 once, $24.99 a year or $3.99 a month
 - Languages: English, German, French, Spanish, Italian, Dutch, Portuguese, Japanese, Korean
 - Website: https://sightlinemac.com
 - App Store: https://apps.apple.com/app/id6812521593
