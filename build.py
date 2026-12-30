@@ -283,6 +283,7 @@ def structured_data(page):
             '@type': 'SoftwareApplication',
             '@id': SITE + '/#app',
             'name': 'Sightline',
+            'alternateName': ['Sightline for Mac', 'Sightline: Screenshots & AI'],
             'operatingSystem': 'macOS 14 or later',
             'applicationCategory': 'UtilitiesApplication',
             'url': SITE + '/',

@@ -1,8 +1,8 @@
 # Sightline
 
-> Sightline is a screenshot app, screen recorder and screencast editor for Mac, with a built in MCP server and CLI so AI agents like Claude Code, Claude Desktop and Codex can take screenshots, record the screen and annotate on your Mac. Capture anything from the menu bar, polish it in an image and video editor, and keep everything on the Mac, with no account.
+> Sightline for Mac is a screenshot and screen recording app for macOS with built-in AI agent support. It includes a screenshot editor for annotations, blur and redaction, scrolling screenshots, text recognition (OCR) to copy text, and a video editor for screen recordings. AI agents can capture, see and edit the screen through the built-in MCP server and CLI.
 
-Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and adds a screenshot editor, scrolling screenshots, text recognition (OCR), pins, a history, screen recording with sound, voice and keystrokes, a video editor for screencasts and an MCP integration for AI coding agents. It is sold in the Mac App Store, needs macOS 14 or later, and is available in English, German, Spanish, French, Italian, Japanese, Korean, Dutch and Brazilian Portuguese. The current version is 2.1.
+Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and adds a screenshot editor, scrolling screenshots, text recognition (OCR), pins, a history, screen recording with sound, voice and keystrokes, a video editor for screencasts and an MCP integration for AI coding agents. It is sold in the Mac App Store, needs macOS 14 or later, and is available in English, German, Spanish, French, Italian, Japanese, Korean, Dutch and Brazilian Portuguese. The current version is 2.1.1.
 
 ## Links
 
@@ -79,7 +79,7 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 ## Pricing
 
 - Free download. Area and full screen capture, copy, save and pins are free.
-- Sightline Pro adds the editor, window and scrolling capture, Capture Text, AI agents, Focus, Show Differences, Remove Background and the full history: 7 days free, then 3.99 USD a month, 24.99 USD a year or 29.99 USD once (or the same tier in other App Store countries).
+- Sightline Pro adds the editor, window and scrolling capture, Capture Text, AI agents, Focus, Show Differences, Remove Background and the full history: 7 days free, then 29.99 USD once, 24.99 USD a year or 3.99 USD a month (or the same tier in other App Store countries).
 
 ## Privacy
 
