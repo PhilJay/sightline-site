@@ -514,6 +514,8 @@ Yes. It’s a free download, with area and full screen capture, copy, save and p
 
 Sightline needs macOS 14, recording macOS 15, and the secrets check and smart names macOS 26. CleanShot X needs macOS 13.0.
 
+See also the [Shottr alternative](https://sightlinemac.com/shottr-alternative/), [Snagit alternative](https://sightlinemac.com/snagit-alternative/), [Xnapper alternative](https://sightlinemac.com/xnapper-alternative/), [Shotbase alternative](https://sightlinemac.com/shotbase-alternative/) and [ScreenVerb alternative](https://sightlinemac.com/screenverb-alternative/) comparisons.
+
 Sources, checked in November 2026: CleanShot X [pricing](https://cleanshot.com/pricing), [features](https://cleanshot.com/features), [screen recording](https://cleanshot.com/screen-recording), [changelog](https://cleanshot.com/changelog), [updates](https://cleanshot.com/why-updates-expire) and [URL scheme API](https://cleanshot.com/docs/api); Sightline’s [App Store page](https://apps.apple.com/us/app/sightline-screenshots-ai/id6812521593) and [docs](https://sightlinemac.com/docs/). “Not described” means we didn’t find it there. Prices change, check before you buy.
 
 CleanShot and CleanShot X are trademarks of their owner. Sightline is not affiliated with or endorsed by CleanShot.
@@ -863,7 +865,7 @@ https://sightlinemac.com/resources/, updated 2026-12-30
 
 Guides, use cases and offers for Sightline, the screenshot and screen recording app for Mac.
 
-[   Screenshots Search screenshots by text on your Mac How to search screenshots by text on a Mac. Press ⌃⌥H in Sightline and type a word you remember. History finds the screenshots that contain it, entirely on your Mac. Read →  ](https://sightlinemac.com/search-screenshots-by-text-mac/) [   Screenshots Copy text from a screenshot on your Mac How to copy text from a screenshot on a Mac. Press ⇧⌘C in Sightline, drag over the text on screen, and it lands on your clipboard, ready to paste. QR codes and barcodes are read too. Read →  ](https://sightlinemac.com/copy-text-from-screenshot-mac/) [   Screen recording Zoom on clicks in a screen recording on your Mac How to zoom on clicks in a screen recording on a Mac. In Sightline’s video editor, Zoom on Clicks adds a smooth 2x zoom for every click or group of clicks, and every zoom stays editable afterwards. Read →  ](https://sightlinemac.com/zoom-on-clicks-screen-recording-mac/) [   Screen recording Screen recording with audio on your Mac How to screen record on a Mac with audio. Sightline records the sound your Mac plays and your voice from the microphone, then lets you mute, lower or raise any part of the sound in its video editor. Read →  ](https://sightlinemac.com/screen-recording-with-audio-mac/) [   Screen recording Show keystrokes in a screen recording on your Mac How to show keystrokes in a screen recording on a Mac. Sightline records shortcuts and typed keys as an editable Keys row, so you can switch modes, hide sensitive stretches and export MP4, MOV or GIF. Read →  ](https://sightlinemac.com/show-keystrokes-screen-recording-mac/) [   Screen recording Turn a screen recording into a GIF on your Mac How to convert a screen recording to a GIF on a Mac. Record with Sightline, trim, zoom, crop and blur in the video editor, then export a looping GIF at the width and frame rate you pick, with its size shown before you export. Read →  ](https://sightlinemac.com/screen-recording-to-gif-mac/) [   Screen recording Crop a screen recording on your Mac How to crop a screen recording on a Mac. Cut away the menu bar, the Dock or a sidebar in Sightline’s video editor, pick a shape like 16:9, 1:1 or 9:16 for Shorts, and export the cropped video as MP4, MOV or GIF. Read →  ](https://sightlinemac.com/crop-screen-recording-mac/) [   Screen recording Trim and cut a screen recording on your Mac How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later. Read →  ](https://sightlinemac.com/trim-screen-recording-mac/) [   Screen recording Blur part of a screen recording on your Mac How to blur part of a screen recording on a Mac. Draw one blur over an email or a name in Sightline’s video editor, and it follows the text while the page scrolls. Or let your AI agent blur every email, password and key. Read →  ](https://sightlinemac.com/blur-screen-recording-mac/) [   Screenshots Blur part of a screenshot on your Mac How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share. Read →  ](https://sightlinemac.com/blur-screenshot-mac/) [   Comparison Shottr alternative for Mac with screen recording: Sightline vs Shottr A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents and measuring, with sources, checked on 2 December 2026. Read →  ](https://sightlinemac.com/shottr-alternative/) [   Screenshots Take a scrolling screenshot on your Mac How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once. Read →  ](https://sightlinemac.com/scrolling-screenshot-mac/) [   Comparison CleanShot X alternative for Mac: Sightline vs CleanShot X A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026. Read →  ](https://sightlinemac.com/cleanshot-x-alternative/) [   Screen recording Screen recording with webcam on your Mac Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor. Read →  ](https://sightlinemac.com/screen-recording-with-webcam-mac/) [   AI agents Give Codex screenshots on your Mac Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again. Read →  ](https://sightlinemac.com/codex-screenshots/) [   AI agents A screenshot MCP server for Claude Code, Codex and Cursor Sightline is a Mac screenshot app with a screenshot MCP server built in. Claude Code, Claude Desktop, Codex, Cursor or any MCP client can capture, read, mark up and record your screen, all on your Mac. Read →  ](https://sightlinemac.com/mcp-screenshot-server/) [   AI agents Let Claude Code see your Mac screen Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it. Read →  ](https://sightlinemac.com/claude-code-screenshots/) [   Design QA Compare your app with the design on your Mac Pin the design over your running app and Sightline numbers every spot that differs, says whether it moved, is missing or looks different, and keeps checking while you fix it. Read →  ](https://sightlinemac.com/compare-design-with-app/)
+[   Comparison Xnapper alternative for Mac with recording and scrolling capture: Sightline vs Xnapper A fair Xnapper alternative for Mac. Sightline vs Xnapper on backgrounds, redaction, scrolling capture, screen recording, AI agents and price, with sources, checked on 30 December 2026. Read →  ](https://sightlinemac.com/xnapper-alternative/) [   Comparison Snagit alternative for Mac without a subscription: Sightline vs Snagit A fair Snagit alternative for Mac. Sightline vs Snagit on price, the video editor, step guides, redaction, AI agents and platforms, with sources, checked on 30 December 2026. Read →  ](https://sightlinemac.com/snagit-alternative/) [   Comparison Shotbase alternative for Mac with a lifetime price: Sightline vs Shotbase A fair Shotbase alternative for Mac. Sightline vs Shotbase on price, screen recording, the video editor, AI agents, organizing captures and accounts, with sources, checked on 30 December 2026. Read →  ](https://sightlinemac.com/shotbase-alternative/) [   Screenshots Search screenshots by text on your Mac How to search screenshots by text on a Mac. Press ⌃⌥H in Sightline and type a word you remember. History finds the screenshots that contain it, entirely on your Mac. Read →  ](https://sightlinemac.com/search-screenshots-by-text-mac/) [   Comparison ScreenVerb alternative for Mac with screen recording: Sightline vs ScreenVerb A fair ScreenVerb alternative for Mac. Sightline vs ScreenVerb on screen recording, AI agents, organizing screenshots, sync and price, with sources, checked on 30 December 2026. Read →  ](https://sightlinemac.com/screenverb-alternative/) [   Screenshots Copy text from a screenshot on your Mac How to copy text from a screenshot on a Mac. Press ⇧⌘C in Sightline, drag over the text on screen, and it lands on your clipboard, ready to paste. QR codes and barcodes are read too. Read →  ](https://sightlinemac.com/copy-text-from-screenshot-mac/) [   Screen recording Zoom on clicks in a screen recording on your Mac How to zoom on clicks in a screen recording on a Mac. In Sightline’s video editor, Zoom on Clicks adds a smooth 2x zoom for every click or group of clicks, and every zoom stays editable afterwards. Read →  ](https://sightlinemac.com/zoom-on-clicks-screen-recording-mac/) [   Screen recording Screen recording with audio on your Mac How to screen record on a Mac with audio. Sightline records the sound your Mac plays and your voice from the microphone, then lets you mute, lower or raise any part of the sound in its video editor. Read →  ](https://sightlinemac.com/screen-recording-with-audio-mac/) [   Screen recording Show keystrokes in a screen recording on your Mac How to show keystrokes in a screen recording on a Mac. Sightline records shortcuts and typed keys as an editable Keys row, so you can switch modes, hide sensitive stretches and export MP4, MOV or GIF. Read →  ](https://sightlinemac.com/show-keystrokes-screen-recording-mac/) [   Screen recording Turn a screen recording into a GIF on your Mac How to convert a screen recording to a GIF on a Mac. Record with Sightline, trim, zoom, crop and blur in the video editor, then export a looping GIF at the width and frame rate you pick, with its size shown before you export. Read →  ](https://sightlinemac.com/screen-recording-to-gif-mac/) [   Screen recording Crop a screen recording on your Mac How to crop a screen recording on a Mac. Cut away the menu bar, the Dock or a sidebar in Sightline’s video editor, pick a shape like 16:9, 1:1 or 9:16 for Shorts, and export the cropped video as MP4, MOV or GIF. Read →  ](https://sightlinemac.com/crop-screen-recording-mac/) [   Screen recording Trim and cut a screen recording on your Mac How to trim a screen recording on a Mac and cut a mistake out of the middle. Split the clip in Sightline’s video editor, delete the part you don’t want, speed up the slow bits, and change the cut later. Read →  ](https://sightlinemac.com/trim-screen-recording-mac/) [   Screen recording Blur part of a screen recording on your Mac How to blur part of a screen recording on a Mac. Draw one blur over an email or a name in Sightline’s video editor, and it follows the text while the page scrolls. Or let your AI agent blur every email, password and key. Read →  ](https://sightlinemac.com/blur-screen-recording-mac/) [   Screenshots Blur part of a screenshot on your Mac How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, cover a password with a solid box, and let Sightline find API keys and tokens before you share. Read →  ](https://sightlinemac.com/blur-screenshot-mac/) [   Comparison Shottr alternative for Mac with screen recording: Sightline vs Shottr A fair Shottr alternative for Mac. Sightline vs Shottr on screen recording, the video editor, Show Differences, AI agents and measuring, with sources, checked on 2 December 2026. Read →  ](https://sightlinemac.com/shottr-alternative/) [   Screenshots Take a scrolling screenshot on your Mac How to take a scrolling screenshot on a Mac. Press ⇧⌘6 in Sightline, scroll a page, chat or Terminal at your own pace, and get one tall image with the title bar kept once. Read →  ](https://sightlinemac.com/scrolling-screenshot-mac/) [   Comparison CleanShot X alternative for Mac: Sightline vs CleanShot X A fair CleanShot X alternative for Mac. Sightline vs CleanShot X on video editing, Show Differences, AI agent tools, privacy and price, with sources, checked in November 2026. Read →  ](https://sightlinemac.com/cleanshot-x-alternative/) [   Screen recording Screen recording with webcam on your Mac Screen record with your webcam on a Mac. Sightline shows you in a camera bubble while you record and keeps the camera editable, so you can move, reshape or hide it later in the video editor. Read →  ](https://sightlinemac.com/screen-recording-with-webcam-mac/) [   AI agents Give Codex screenshots on your Mac Codex screenshots without copy and paste. Sightline’s built-in MCP server lets Codex CLI capture a window on your Mac, compare it with your design, fix what differs and check again. Read →  ](https://sightlinemac.com/codex-screenshots/) [   AI agents A screenshot MCP server for Claude Code, Codex and Cursor Sightline is a Mac screenshot app with a screenshot MCP server built in. Claude Code, Claude Desktop, Codex, Cursor or any MCP client can capture, read, mark up and record your screen, all on your Mac. Read →  ](https://sightlinemac.com/mcp-screenshot-server/) [   AI agents Let Claude Code see your Mac screen Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac, compare it with your design, number what differs and fix it. Read →  ](https://sightlinemac.com/claude-code-screenshots/) [   Design QA Compare your app with the design on your Mac Pin the design over your running app and Sightline numbers every spot that differs, says whether it moved, is missing or looks different, and keeps checking while you fix it. Read →  ](https://sightlinemac.com/compare-design-with-app/)
 
 
 ### Turn a screen recording into a GIF on your Mac
@@ -1052,6 +1054,72 @@ No. The camera is only on when you choose one, stays on your Mac, and AI agents 
 macOS is a trademark of Apple Inc. Sightline is not affiliated with or endorsed by Apple.
 
 
+### ScreenVerb alternative for Mac with screen recording: Sightline vs ScreenVerb
+
+https://sightlinemac.com/screenverb-alternative/, updated 2026-12-30
+
+A fair ScreenVerb alternative for Mac. Sightline vs ScreenVerb on screen recording, AI agents, organizing screenshots, sync and price, with sources, checked on 30 December 2026.
+
+#### A ScreenVerb alternative that also records your screen.
+
+Looking for a ScreenVerb alternative on your Mac that also records the screen? Sightline is a screenshot and screen recording app with an image editor, a video editor and a built-in MCP server, so AI agents like Claude Code or Codex can capture, see and edit for you.
+
+ScreenVerb is a screenshot app for Mac, iPhone and iPad built around AI actions. Here is how the two compare.
+
+#### Sightline vs ScreenVerb at a glance.
+
+As of 30 December 2026, prices in US dollars.
+
+Topic | Sightline | ScreenVerb
+
+Price | $29.99 once, all future updates. Or $3.99 a month or $24.99 a year. Free download, 7-day trial. | Free tier. Pro $39 once for up to 5 devices, 1 year of updates, then $19 a year to extend. Max $84 a year.
+
+Screen recording | Voice and camera, then a timeline editor with zooms, keystrokes and a blur that follows. MP4, MOV or GIF. | Not described on its site.
+
+AI | Built-in MCP server and CLI: agents capture, read, mark up, record and edit. On-device secrets check and smart names (macOS 26). | AI actions on number keys, like translate, summarize and explain, with your own key or ScreenVerb Cloud.
+
+AI agents | MCP server and CLI built in (29 tools; 28 in the App Store build). | MCP support connects its screenshot library to AI agents.
+
+Devices and sharing | Mac. No account, no analytics, files stay on your Mac. | Mac, iPhone and iPad with a synced library, plus share links.
+
+#### Where Sightline does better.
+
+- Screen recording with your voice and camera
+- A video editor: split, trim, zoom, crop and show keystrokes
+- Agents that edit: Claude Code or Codex capture, mark up and compare for you
+- Show Differences: a numbered list of what differs from the design
+- All future updates included in the $29.99 lifetime price
+
+#### Where ScreenVerb is stronger.
+
+- AI actions that translate, summarize or explain a screenshot and paste the answer
+- iPhone and iPad, with a synced library and share links
+
+#### Questions
+
+##### Is Sightline a good ScreenVerb alternative?
+
+Yes, if you also record your screen, or want AI agents to capture and edit for you on your Mac. If you want AI answers about a screenshot or sync with iPhone and iPad, ScreenVerb may fit better.
+
+##### Does ScreenVerb record the screen?
+
+ScreenVerb’s site describes screenshots, not screen recording, as of 30 December 2026. Sightline records with your voice and camera and edits the video. Recording needs macOS 15.
+
+##### Can AI agents use Sightline?
+
+Yes. Sightline has an MCP server and a CLI built in, so Claude Code, Codex and other agents can capture, read, mark up, record and edit on your Mac.
+
+##### Can I try Sightline before paying?
+
+Yes. It’s a free download, and Sightline Pro, with the editors, recording and AI agents, is free for 7 days.
+
+See also the [CleanShot X alternative](https://sightlinemac.com/cleanshot-x-alternative/), [Shottr alternative](https://sightlinemac.com/shottr-alternative/), [Snagit alternative](https://sightlinemac.com/snagit-alternative/), [Xnapper alternative](https://sightlinemac.com/xnapper-alternative/) and [Shotbase alternative](https://sightlinemac.com/shotbase-alternative/) comparisons.
+
+Sources, checked on 30 December 2026: ScreenVerb’s [homepage](https://screenverb.com/), [features](https://screenverb.com/features) and [pricing](https://screenverb.com/pricing); Sightline’s [App Store page](https://apps.apple.com/us/app/sightline-screenshots-ai/id6812521593) and [docs](https://sightlinemac.com/docs/). “Not described” means we didn’t find it there. Prices change, check before you buy.
+
+ScreenVerb is a trademark of its owner. Sightline is not affiliated with or endorsed by ScreenVerb.
+
+
 ### Take a scrolling screenshot on your Mac
 
 https://sightlinemac.com/scrolling-screenshot-mac/, updated 2026-11-29
@@ -1178,6 +1246,91 @@ Sightline is a free download, and History shows the last 24 hours. Sightline Pro
 Claude Code is a trademark of Anthropic and Codex of OpenAI. Sightline is not affiliated with or endorsed by them.
 
 
+### Shotbase alternative for Mac with a lifetime price: Sightline vs Shotbase
+
+https://sightlinemac.com/shotbase-alternative/, updated 2026-12-30
+
+A fair Shotbase alternative for Mac. Sightline vs Shotbase on price, screen recording, the video editor, AI agents, organizing captures and accounts, with sources, checked on 30 December 2026.
+
+#### A Shotbase alternative with a lifetime price.
+
+Looking for a Shotbase alternative on your Mac that you pay for once? Sightline is a screenshot and screen recording app with an image editor, a video editor and a built-in MCP server for AI agents. Sightline Pro costs $29.99 once and includes all future updates.
+
+Shotbase is a Mac app for screenshots, recordings and webpage captures, with local AI to organize them. Here is how the two compare.
+
+#### Sightline vs Shotbase at a glance.
+
+As of 30 December 2026, prices in US dollars.
+
+Topic | Sightline | Shotbase
+
+Price | $29.99 once, all future updates. Or $3.99 a month or $24.99 a year. Free download, 7-day trial. | Pro $156 a year, or $25 a month. 7-day free trial.
+
+Screen recording | System sound, voice and camera. Timeline with split, trim, speed, zooms, keystrokes and a blur that follows. | Camera, mic and system audio. Motion editor with automatic zooms, text effects and 3D transformations.
+
+Screenshots | Area, window, full screen and scrolling capture, with annotations, Style backgrounds and Remove Background. | Area, window, full screen and scrolling capture, plus full-page webpage captures at chosen breakpoints.
+
+Organizing | History searches the text inside screenshots, with favorites. Smart names on macOS 26. | Local AI names, tags and summarizes captures on Apple silicon Macs.
+
+AI agents | Built-in MCP server and CLI (29 tools; 28 in the App Store build), edits show live in your open editor. | Shotbase MCP lets agents capture, record, edit and share.
+
+Account and sharing | No account, no analytics. Files stay on your Mac. | Sign in to an account. Share links with reactions and feedback.
+
+#### Where Sightline does better.
+
+- Pay once: $29.99 lifetime includes every future version
+- No account and no analytics, captures stay on your Mac
+- Blur that follows what it covers while the page scrolls
+- Show Differences: a numbered list of what differs from the design
+- History by text: find a screenshot by a word in it
+
+#### Where Shotbase is stronger.
+
+- Share links with reactions and feedback from your team
+- Local AI organizing: automatic names, tags and summaries
+- Webpage captures at chosen breakpoints, and 3D effects for recordings
+
+#### Shotbase alternative with a lifetime price: what it costs.
+
+##### Sightline
+
+$29.99
+
+Lifetime, all future updates, no renewal.
+
+##### Shotbase Pro
+
+$156
+
+Per year, or $25 a month
+
+3 years: $29.99 once vs $468
+
+#### Questions
+
+##### Is Sightline a good Shotbase alternative?
+
+Yes, if you want screenshots, screen recording and AI agent tools without a subscription or an account. If you rely on share links with team feedback or automatic AI tags, Shotbase may fit better.
+
+##### Does Sightline work with AI agents like Shotbase?
+
+Yes. Sightline has an MCP server and a CLI built in, so Claude Code, Codex and other agents can capture, read, mark up, record and edit on your Mac.
+
+##### Is there a Shotbase alternative without a subscription?
+
+Sightline Pro costs $29.99 once and includes all future updates. Shotbase Pro is $156 a year or $25 a month, as of 30 December 2026.
+
+##### Can I try Sightline before paying?
+
+Yes. It’s a free download, and Sightline Pro, with the editors, recording and AI agents, is free for 7 days.
+
+See also the [CleanShot X alternative](https://sightlinemac.com/cleanshot-x-alternative/), [Shottr alternative](https://sightlinemac.com/shottr-alternative/), [Snagit alternative](https://sightlinemac.com/snagit-alternative/), [Xnapper alternative](https://sightlinemac.com/xnapper-alternative/) and [ScreenVerb alternative](https://sightlinemac.com/screenverb-alternative/) comparisons.
+
+Sources, checked on 30 December 2026: Shotbase’s [homepage](https://shotbase.com/), [MCP page](https://shotbase.com/mcp) and [guide](https://shotbase.com/guide); Sightline’s [App Store page](https://apps.apple.com/us/app/sightline-screenshots-ai/id6812521593) and [docs](https://sightlinemac.com/docs/). Prices change, check before you buy.
+
+Shotbase is a trademark of its owner. Sightline is not affiliated with or endorsed by Shotbase.
+
+
 ### Shottr alternative for Mac with screen recording: Sightline vs Shottr
 
 https://sightlinemac.com/shottr-alternative/, updated 2026-12-02
@@ -1241,6 +1394,8 @@ Yes. Give them different shortcuts in each app’s settings if they overlap.
 ##### Can I try Sightline before paying?
 
 Yes. It’s a free download, and Sightline Pro, with the editor, recording and AI agents, is free for 7 days.
+
+See also the [CleanShot X alternative](https://sightlinemac.com/cleanshot-x-alternative/), [Snagit alternative](https://sightlinemac.com/snagit-alternative/), [Xnapper alternative](https://sightlinemac.com/xnapper-alternative/), [Shotbase alternative](https://sightlinemac.com/shotbase-alternative/) and [ScreenVerb alternative](https://sightlinemac.com/screenverb-alternative/) comparisons.
 
 Sources, checked on 2 December 2026: Shottr’s [homepage](https://shottr.cc), [release notes](https://shottr.cc/newversion.html) and [FAQ](https://shottr.cc/kb/faq); Sightline’s [App Store page](https://apps.apple.com/us/app/sightline-screenshots-ai/id6812521593) and [docs](https://sightlinemac.com/docs/). “Not on its site” means we didn’t find it there.
 
@@ -1316,6 +1471,94 @@ Sightline is a free download. Recording and the video editor need Sightline Pro:
 macOS is a trademark of Apple Inc., Claude Code of Anthropic and Codex of OpenAI. Sightline is not affiliated with or endorsed by them.
 
 
+### Snagit alternative for Mac without a subscription: Sightline vs Snagit
+
+https://sightlinemac.com/snagit-alternative/, updated 2026-12-30
+
+A fair Snagit alternative for Mac. Sightline vs Snagit on price, the video editor, step guides, redaction, AI agents and platforms, with sources, checked on 30 December 2026.
+
+#### A Snagit alternative for Mac, paid once.
+
+Looking for a Snagit alternative on your Mac without a yearly subscription? Sightline is a screenshot and screen recording app with an image editor and a video editor, free to download. Sightline Pro costs $29.99 once and includes all future updates.
+
+Snagit is screen capture and screen recording software for Windows and macOS, made by TechSmith. Here is how the two compare.
+
+#### Sightline vs Snagit at a glance.
+
+As of 30 December 2026, prices in US dollars.
+
+Topic | Sightline | Snagit
+
+Price | $29.99 once, all future updates. Or $3.99 a month or $24.99 a year. Free download, 7-day trial. | $39 per user per year, billed yearly. 14-day money-back guarantee.
+
+Platforms | Mac, macOS 14 or later, recording macOS 15. | Windows and macOS, macOS 14 or later.
+
+Video editing | Timeline in the same app: split, trim, reorder, speed, zooms, keystrokes, camera lane, a blur that follows. | Trim clips, combine videos, reduce background noise. Full timeline editing in Camtasia Editor, part of Camtasia Pro.
+
+Step-by-step guides | Step numbers you place in the editor, plus numbered steps from an AI agent. | Step Capture turns your clicks into a numbered guide.
+
+Hiding private details | Blur, pixelate or a solid box. Finds passwords, API keys and tokens before you share (macOS 26). | Smart Redact finds emails, phone numbers and credit card details, on your device. Manual blur too.
+
+AI agents | Built-in MCP server and CLI (29 tools; 28 in the App Store build). | No MCP server or CLI described on its product page.
+
+Account and sharing | No account, no analytics. Files stay on your Mac. | Sign in to unlock. Shareable links, up to 25 videos on Screencast.
+
+#### Where Sightline does better.
+
+- Pay once: $29.99 lifetime includes every future version
+- A full video editor in the same app, with zooms, keystrokes and camera
+- Blur that follows what it covers while the page scrolls
+- Show Differences: a numbered list of what differs from the design
+- AI agents: Claude Code or Codex capture, mark up and edit for you
+- No account and no analytics
+
+#### Where Snagit is stronger.
+
+- Windows and Mac, so mixed teams can use one tool
+- Step Capture, which builds a guide from your clicks automatically
+- Share links, Screencast hosting, Themes and team deployment
+
+#### Snagit alternative without a subscription: what it costs.
+
+##### Sightline
+
+$29.99
+
+Lifetime, all future updates, no renewal.
+
+##### Snagit
+
+$39
+
+Per user per year, billed yearly
+
+3 years: $29.99 once vs $117
+
+#### Questions
+
+##### Is Sightline a good Snagit alternative for Mac?
+
+Yes, if you want screenshots and screen recordings with a video editor in one app, paid once. If you need Snagit on Windows too, or its automatic Step Capture guides, Snagit may fit better.
+
+##### Is there a Snagit alternative without a subscription?
+
+Sightline Pro costs $29.99 once and includes all future updates. Snagit Individual is $39 per user per year, as of 30 December 2026.
+
+##### Does Sightline record the screen like Snagit?
+
+Yes. Sightline records with system sound, your voice and your camera, then opens the recording in its video editor. Recording needs macOS 15.
+
+##### Can I try Sightline before paying?
+
+Yes. It’s a free download, and Sightline Pro, with the editors, recording and AI agents, is free for 7 days.
+
+See also the [CleanShot X alternative](https://sightlinemac.com/cleanshot-x-alternative/), [Shottr alternative](https://sightlinemac.com/shottr-alternative/), [Xnapper alternative](https://sightlinemac.com/xnapper-alternative/), [Shotbase alternative](https://sightlinemac.com/shotbase-alternative/) and [ScreenVerb alternative](https://sightlinemac.com/screenverb-alternative/) comparisons.
+
+Sources, checked on 30 December 2026: Snagit’s [product page](https://www.techsmith.com/snagit/) and [store page](https://www.techsmith.com/store/snagit); Sightline’s [App Store page](https://apps.apple.com/us/app/sightline-screenshots-ai/id6812521593) and [docs](https://sightlinemac.com/docs/). “Not described” means we didn’t find it there. Prices change, check before you buy.
+
+Snagit, Camtasia and TechSmith are trademarks of their owner. Sightline is not affiliated with or endorsed by TechSmith.
+
+
 ### Trim and cut a screen recording on your Mac
 
 https://sightlinemac.com/trim-screen-recording-mac/, updated 2026-12-09
@@ -1370,6 +1613,77 @@ Cut that stretch, or draw a blur over it. See [how to blur part of a screen reco
 Sightline is a free download. Recording and the editor need Sightline Pro: 7 days free, then $29.99 once, $3.99 a month or $24.99 a year (US prices). Recording needs macOS 15.
 
 macOS is a trademark of Apple Inc., Claude Code of Anthropic and Codex of OpenAI. Sightline is not affiliated with or endorsed by them.
+
+
+### Xnapper alternative for Mac with recording and scrolling capture: Sightline vs Xnapper
+
+https://sightlinemac.com/xnapper-alternative/, updated 2026-12-30
+
+A fair Xnapper alternative for Mac. Sightline vs Xnapper on backgrounds, redaction, scrolling capture, screen recording, AI agents and price, with sources, checked on 30 December 2026.
+
+#### An Xnapper alternative that also records and scrolls.
+
+Looking for an Xnapper alternative on your Mac that also records the screen or captures long pages? Sightline puts screenshots on a background with padding, rounded corners and a shadow, and adds scrolling capture, screen recording with a video editor and a built-in MCP server for AI agents.
+
+Xnapper is a screenshot app for Mac that adds a matching background automatically. Here is how the two compare.
+
+#### Sightline vs Xnapper at a glance.
+
+As of 30 December 2026, prices in US dollars.
+
+Topic | Sightline | Xnapper
+
+Price | $29.99 once, all future updates. Or $3.99 a month or $24.99 a year. Free download, 7-day trial. | Free with a watermark. $29.99 once for one Mac, no watermark, 1 year of updates, then optional renewal at 40% off.
+
+Backgrounds | Style: backgrounds, padding, rounded corners and shadow, with looks, your own presets, a gradient, a color or your picture. | Adds a matching background automatically, centers the content, with padding, rounded corners and shadow.
+
+Scrolling capture | You scroll up or down, Sightline follows and stitches. | Its site says it does not capture long scrolling pages.
+
+Screen recording | Voice and camera, then a timeline editor with zooms, keystrokes and a blur that follows. MP4, MOV or GIF. | Its site says it does not record video.
+
+Hiding private details | Blur, pixelate or a solid box. Finds passwords, API keys and tokens before you share (macOS 26). | Redact finds emails, credit card numbers, IP addresses and API keys.
+
+AI agents | Built-in MCP server and CLI (29 tools; 28 in the App Store build). | No MCP server or CLI described on its site.
+
+macOS | 14 or later, recording 15. | 13 or later.
+
+#### Where Sightline does better.
+
+- Scrolling screenshots of long pages, chats and documents
+- Screen recording with your voice and camera
+- A video editor: split, trim, zoom, crop and show keystrokes
+- Show Differences: a numbered list of what differs from the design
+- AI agents: Claude Code or Codex capture, mark up and style for you
+- All future updates included in the $29.99 lifetime price
+
+#### Where Xnapper is stronger.
+
+- Automatic styling: it picks a matching background and balances the content for you
+- Free to use with a watermark, and it runs on macOS 13
+
+#### Questions
+
+##### Is Sightline a good Xnapper alternative?
+
+Yes, if you also want scrolling screenshots, screen recording or AI agent tools, and backgrounds for your screenshots. If you only want screenshots styled automatically, Xnapper does that well.
+
+##### Can Sightline add a background to a screenshot?
+
+Yes. Style puts a screenshot on a background with padding, rounded corners and a soft shadow. Pick a look, a gradient, a color or your own picture.
+
+##### Does Xnapper record the screen?
+
+Xnapper’s site says it does not record video or capture long scrolling pages. Sightline does both, and recording needs macOS 15.
+
+##### Can I try Sightline before paying?
+
+Yes. It’s a free download, and Sightline Pro, with the editor, recording and AI agents, is free for 7 days.
+
+See also the [CleanShot X alternative](https://sightlinemac.com/cleanshot-x-alternative/), [Shottr alternative](https://sightlinemac.com/shottr-alternative/), [Snagit alternative](https://sightlinemac.com/snagit-alternative/), [Shotbase alternative](https://sightlinemac.com/shotbase-alternative/) and [ScreenVerb alternative](https://sightlinemac.com/screenverb-alternative/) comparisons.
+
+Sources, checked on 30 December 2026: Xnapper’s [homepage](https://xnapper.com/) and [pricing](https://xnapper.com/pricing); Sightline’s [App Store page](https://apps.apple.com/us/app/sightline-screenshots-ai/id6812521593) and [docs](https://sightlinemac.com/docs/). “Not described” means we didn’t find it there. Prices change, check before you buy.
+
+Xnapper is a trademark of its owner. Sightline is not affiliated with or endorsed by Xnapper.
 
 
 ### Zoom on clicks in a screen recording on your Mac
