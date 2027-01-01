@@ -90,6 +90,7 @@ Sightline replaces the macOS screenshot tool (⌘⇧3, ⌘⇧4, ⌘⇧5) and add
 
 ## Pages
 
+- [Beautify a screenshot on your Mac](https://sightlinemac.com/beautify-screenshot-mac/): How to beautify a screenshot on a Mac. Sightline puts it on a background with padding, rounded corners and a shadow in one click, ready to post or share.
 - [Blur part of a screen recording on your Mac](https://sightlinemac.com/blur-screen-recording-mac/): How to blur part of a screen recording on a Mac. Draw one blur in Sightline’s video editor and it follows the text while the page scrolls.
 - [Blur part of a screenshot on your Mac](https://sightlinemac.com/blur-screenshot-mac/): How to blur part of a screenshot on a Mac. Press B in Sightline’s editor to blur or pixelate, or cover a password with a solid box.
 - [Let Claude Code see your Mac screen](https://sightlinemac.com/claude-code-screenshots/): Give Claude Code screenshots it takes itself. Sightline’s MCP server lets Claude Code capture a window on your Mac and compare it with your design.

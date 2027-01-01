@@ -1,6 +1,8 @@
 .DS_Store
 
 # pages built from _pages/ by build.sh
+/beautify-screenshot-mac/
+/de/beautify-screenshot-mac/
 /blur-screen-recording-mac/
 /de/blur-screen-recording-mac/
 /blur-screenshot-mac/
