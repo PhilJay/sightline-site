@@ -368,6 +368,7 @@ def render(page, pages, layout, strings):
         'related': related(page, pages, t),
         'mark': MARK.format(page['source']),
         'lang': page['lang'],
+        'year': str(date.today().year),
         'title': html.escape(page['title']),
         'head_title': html.escape(head_title(page)),
         'description': html.escape(page['description']),
@@ -503,10 +504,18 @@ def with_styles(text, styles, name):
     return updated
 
 
+COPYRIGHT_YEAR = re.compile(r'<span class="copyright-year">\d{4}</span>')
+
+
+def with_copyright_year(text):
+    return COPYRIGHT_YEAR.sub(f'<span class="copyright-year">{date.today().year}</span>', text)
+
+
 def inline_styles(styles):
     pages = sorted(ROOT.glob('*.html')) + sorted(ROOT.glob('*/index.html')) + sorted(ROOT.glob('de/*/index.html')) + sorted(ROOT.glob('docs/*/index.html'))
     for page in pages:
-        write_if_changed(page, with_styles(page.read_text(), styles, page.relative_to(ROOT)))
+        text = with_copyright_year(page.read_text())
+        write_if_changed(page, with_styles(text, styles, page.relative_to(ROOT)))
 
 
 def update_gitignore(pages):
