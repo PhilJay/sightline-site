@@ -1840,7 +1840,7 @@ kbd { background: rgba(16, 38, 43, 0.05); }
   </main>
 
   <footer class="wrap footer">
-    <span>© 2026 Sightline</span>
+    <span>© <span class="copyright-year">2027</span> Sightline</span>
     <div class="footer-badges">
       <a class="footer-badge" href="https://macpip.com/apps/sightline-screenshots-ai?ref=badge">
         <img src="https://macpip.com/badge/sightline-screenshots-ai.svg" height="58" alt="Listed on MacPip">
@@ -1861,6 +1861,7 @@ kbd { background: rgba(16, 38, 43, 0.05); }
       <a href="../" hreflang="en" lang="en" data-lang="en">English</a>
     </nav>
   </footer>
+  <script>document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
 </div>
 <script>
 function playWhenShown(video, start) {

@@ -1106,7 +1106,7 @@ kbd { background: rgba(16, 38, 43, 0.05); }
   </main>
 
   <footer class="wrap footer">
-    <span>© 2026 Sightline</span>
+    <span>© <span class="copyright-year">2027</span> Sightline</span>
     <nav>
       <a href="/docs/">Docs</a>
       <a href="/resources/">Resources</a>
@@ -1115,6 +1115,7 @@ kbd { background: rgba(16, 38, 43, 0.05); }
       <a href="/imprint.html">Imprint</a>
     </nav>
   </footer>
+  <script>document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
 </div>
 <script>
 document.querySelectorAll('.code .copy').forEach(function (button) {
